@@ -1,0 +1,5 @@
+{"text": "қызыл допқа бар", "gold": {"action": "goto", "obj_type": "ball", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": "red", "loc": null}}
+{"text": "көк қорапқа бар", "gold": {"action": "goto", "obj_type": "box", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "blue", "loc": "left"}}
+{"text": "сары кілтке бар", "gold": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": "right"}}
+{"text": "сұр есікке бар", "gold": {"action": "goto", "obj_type": "door", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "left"}}
+{"text": "көк допты алып кел", "gold": {"action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}, "pred": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}}

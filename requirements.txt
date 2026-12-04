@@ -1,0 +1,18 @@
+# core (week 8): simulator, planner, rule parser, demo
+minigrid>=3.0
+pillow
+imageio
+numpy
+pytest
+
+# speech (week 10-11)
+openai-whisper
+sounddevice
+soundfile
+pyttsx3
+jiwer
+
+# command understanding (week 9-10)
+torch
+transformers
+anthropic

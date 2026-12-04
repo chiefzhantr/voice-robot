@@ -1,0 +1,2 @@
+{"text": "now drive to that read key", "gold": {"action": "goto", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": null, "loc": null}}
+{"text": "collect this great box", "gold": {"action": "pickup", "obj_type": "box", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}

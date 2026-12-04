@@ -1,0 +1,25 @@
+{"text": "иди к красному мячу", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "подойди к синей коробке", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "иди к жёлтому ключу", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "подойди к серой двери", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "найди зелёный мяч", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "иди к фиолетовой коробке слева", "action": "goto", "obj_type": "box", "color": "purple", "loc": "left"}
+{"text": "возьми красный ключ", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "подними синий мяч", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "принеси зелёную коробку", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "возьми жёлтый мяч", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "забери серый ключ", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "возьми коробку справа", "action": "pickup", "obj_type": "box", "color": null, "loc": "right"}
+{"text": "открой красную дверь", "action": "open", "obj_type": "door", "color": "red", "loc": null}
+{"text": "открой синюю дверь", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "открой дверь впереди", "action": "open", "obj_type": "door", "color": null, "loc": "front"}
+{"text": "қызыл допқа бар", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "көк қорапқа бар", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "сары кілтке бар", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "сұр есікке бар", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "жасыл допты ал", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "күлгін қорапты ал", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "қызыл кілтті ал", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "көк допты алып кел", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "сары есікті аш", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "жасыл есікті аш", "action": "open", "obj_type": "door", "color": "green", "loc": null}

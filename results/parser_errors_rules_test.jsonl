@@ -1,0 +1,12 @@
+{"text": "um pick that yellow ball behind you up", "gold": {"action": "pickup", "obj_type": "ball", "color": "yellow", "loc": "behind"}, "pred": {"action": "goto", "obj_type": "ball", "color": "yellow", "loc": "behind"}}
+{"text": "now drive to that read key", "gold": {"action": "goto", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": null, "loc": null}}
+{"text": "take bowl", "gold": {"action": "pickup", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": null, "loc": null}}
+{"text": "hey robot that yellow dore go there", "gold": {"action": "goto", "obj_type": "door", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": "yellow", "loc": null}}
+{"text": "retrieve a violet fox", "gold": {"action": "pickup", "obj_type": "box", "color": "purple", "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": "purple", "loc": null}}
+{"text": "now take the read key", "gold": {"action": "pickup", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": null, "loc": null}}
+{"text": "collect this great box", "gold": {"action": "pickup", "obj_type": "box", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
+{"text": "retrieve green kee on your left", "gold": {"action": "pickup", "obj_type": "key", "color": "green", "loc": "left"}, "pred": {"action": "pickup", "obj_type": null, "color": "green", "loc": "left"}}
+{"text": "go over to grey fox", "gold": {"action": "goto", "obj_type": "box", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": "grey", "loc": null}}
+{"text": "pick the green key to your right up", "gold": {"action": "pickup", "obj_type": "key", "color": "green", "loc": "right"}, "pred": {"action": "goto", "obj_type": "key", "color": "green", "loc": "right"}}
+{"text": "find that dore", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": null, "loc": null}}
+{"text": "hey robot pick a purple key in front up", "gold": {"action": "pickup", "obj_type": "key", "color": "purple", "loc": "front"}, "pred": {"action": "goto", "obj_type": "key", "color": "purple", "loc": "front"}}

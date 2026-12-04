@@ -1,0 +1,21 @@
+file,speaker,language,reference,hypothesis,wer,parsed_ok,success,status,cause,latency_s,reply
+say/en_000.wav,say,en,drive to the red key,Drive to the red key.,0.0,True,True,success,ok,0.3758315420127474,Done. I am at the red key.
+say/en_001.wav,say,en,pick up the blue key behind you,Pick up the blue key behind you.,0.0,True,True,success,ok,0.2609761250205338,Done. I picked up the blue key behind you.
+say/en_002.wav,say,en,i want you to go to the red box,I want you to go to the red box.,0.0,True,True,success,ok,0.3010541260591708,Done. I am at the red box.
+say/en_003.wav,say,en,open the grey door,Open the grey door.,0.0,True,True,success,ok,0.2311547079589218,Done. I opened the grey door.
+say/en_004.wav,say,en,move towards the red box,Move towards the red box.,0.0,True,True,success,ok,0.2346882910351269,Done. I am at the red box.
+say/en_005.wav,say,en,go get the yellow key,Go get the yellow key.,0.0,True,True,success,ok,0.2496211250545457,Done. I picked up the yellow key.
+say/en_006.wav,say,en,head towards the blue ball,Head towards the blue ball.,0.0,True,True,success,ok,0.23724304197821766,Done. I am at the blue ball.
+say/en_007.wav,say,en,unlock the door in front of you,Unlock the door in front of you.,0.0,True,True,success,ok,0.27798933401936665,Done. I opened the door in front of you.
+say/en_008.wav,say,en,go to the blue key,Go to the blue key.,0.0,True,True,success,ok,0.22745033301180229,Done. I am at the blue key.
+say/en_009.wav,say,en,pick up the box on your right,Pick up the box on your right.,0.0,True,True,success,ok,0.26216158299939707,Done. I picked up the box on your right.
+say/en_010.wav,say,en,travel to the red ball,Travel to the red ball.,0.0,True,True,success,ok,0.23068774899002165,Done. I am at the red ball.
+say/en_011.wav,say,en,can you open the door behind you,Can you open the door behind you?,0.0,True,True,success,ok,0.25390500004868954,Done. I opened the door behind you.
+say/en_012.wav,say,en,go to the red key,Go to the red key.,0.0,True,True,success,ok,0.2244267919450067,Done. I am at the red key.
+say/en_013.wav,say,en,i need the green key pick it up,I need the green key pick it up.,0.0,True,True,success,ok,0.27269670797977597,Done. I picked up the green key.
+say/en_014.wav,say,en,can you go to the blue ball,Can you go to the blue ball?,0.0,True,True,success,ok,0.25278841698309407,Done. I am at the blue ball.
+say/en_015.wav,say,en,open the blue door,Open the blue door.,0.0,True,True,success,ok,0.21888925204984844,Done. I opened the blue door.
+say/en_016.wav,say,en,go to the red key,Go to the red key.,0.0,True,True,success,ok,0.23016670893412083,Done. I am at the red key.
+say/en_017.wav,say,en,pick up the purple ball,Pick up the purple ball.,0.0,True,True,success,ok,0.23344737605657429,Done. I picked up the purple ball.
+say/en_018.wav,say,en,head towards the red key,Head towards the red key.,0.0,True,True,success,ok,0.23212229198543355,Done. I am at the red key.
+say/en_019.wav,say,en,i want the blue door opened,I want the blue door opened.,0.0,True,True,success,ok,0.25830104196211323,Done. I opened the blue door.
