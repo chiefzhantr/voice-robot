@@ -57,3 +57,43 @@ def test_end_to_end_success(level):
         env.reset(seed=seed)
         log = RobotAgent(P).run(env, env.unwrapped.mission)
         assert log.env_success, (seed, log)
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("drop it", Goal("drop", None)),
+    ("put the red ball down", Goal("drop", "ball", "red")),
+    ("положи ключ", Goal("drop", "key")),
+])
+def test_rule_parser_drop(text, expected):
+    assert P.parse(text) == expected
+
+
+def test_commands_chain_on_one_map():
+    env = make_env("BabyAI-GoTo-v0", render_mode=None)
+    env.reset(seed=2)
+    env.unwrapped.max_steps = 10**9
+    agent = RobotAgent(P)
+    assert agent.run(env, "pick up the yellow ball").status == "success"
+    log = agent.run(env, "pick up the blue key")  # hands full: drops the ball first
+    assert log.status == "success" and "put down the yellow ball" in log.reply
+    assert agent.run(env, "drop it").status == "success"
+    assert agent.run(env, "drop it").status == "nothing_to_do"
+
+
+def test_quests_are_winnable():
+    import random
+
+    from voicebot.game import Quest, generate_quest
+
+    for seed in range(15):
+        env = make_env("BabyAI-GoTo-v0", render_mode=None)
+        env.reset(seed=seed)
+        env.unwrapped.max_steps = 10**9
+        q = Quest(generate_quest(env, 4, random.Random(seed)))
+        assert len(q.tasks) == 4
+        for _ in range(10):
+            if q.done:
+                break
+            for cmd in q.hint().removeprefix("Try: ").rstrip(".").split(", then: "):
+                q.update(env, RobotAgent(P).run(env, cmd))
+        assert q.done, (seed, [t.text() for t in q.tasks])

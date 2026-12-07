@@ -18,6 +18,12 @@ ACTION_PATTERNS = [
         r"открой\w*", r"открыть", r"отвори\w*",
         r"аш\b", r"ашыңыз", r"ашшы",
     ]),
+    ("drop", [
+        r"\bdrop\w*", r"\bput\s+(?:\w+\s+){0,4}down\b", r"\bput\s+down\b", r"\brelease\w*",
+        r"\blet\s+go\b", r"\bset\s+(?:\w+\s+){0,3}down\b",
+        r"положи\w*", r"брось\w*", r"отпусти\w*", r"поставь\w*",
+        r"\bқой\b", r"қойыңыз", r"таста\w*",
+    ]),
     ("pickup", [
         r"\bpick\w*\s+(?:\w+\s+){0,4}up\b", r"\bpick\s*up\b", r"\bgrab\w*", r"\btake\b",
         r"\bfetch\w*", r"\bget\b", r"\bcollect\w*", r"\blift\w*", r"\bbring\b",
@@ -91,6 +97,8 @@ class RuleParser:
         # is treated as "go to".
         if action is None and obj is not None:
             action = "open" if obj == "door" and "open" in t else "goto"
+        if action == "drop" and obj == "door":
+            obj = None
         # "get to the door" / "get the door": you cannot pick up a door, so go to it.
         if action == "pickup" and obj == "door":
             action = "goto"

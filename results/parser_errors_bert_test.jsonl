@@ -1,2 +1,5 @@
-{"text": "now drive to that read key", "gold": {"action": "goto", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": null, "loc": null}}
-{"text": "collect this great box", "gold": {"action": "pickup", "obj_type": "box", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
+{"text": "um go and open that read door", "gold": {"action": "open", "obj_type": "door", "color": "red", "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": null}}
+{"text": "i want the blew door in front opened", "gold": {"action": "open", "obj_type": "door", "color": "blue", "loc": "front"}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "hey robot go get blew key", "gold": {"action": "pickup", "obj_type": "key", "color": "blue", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": null, "loc": null}}
+{"text": "reach that read box", "gold": {"action": "goto", "obj_type": "box", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "can you grab the great sphere", "gold": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "ball", "color": null, "loc": null}}

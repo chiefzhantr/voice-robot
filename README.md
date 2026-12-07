@@ -4,7 +4,7 @@ A user says a command ("go get the red ball"). Whisper turns it into text, a par
 turns the text into a goal, A* plans a path, the robot moves in the BabyAI simulator
 and answers by voice ("Done. I picked up the red ball." / "There is no green box here.").
 
-<p><img src="results/demo_multiroom.gif" width="260" alt="go get the yellow ball"> <img src="results/demo_maze.gif" width="260" alt="go to the blue ball"></p>
+<p><img src="results/demo_quest.gif" width="300" alt="quest mode"> <img src="results/demo_multiroom.gif" width="250" alt="go get the yellow ball"></p>
 
 ```
 mic ─► Whisper ─► parser (rules | DistilBERT | LLM) ─► A* / BFS ─► BabyAI robot ─► pyttsx3 reply
@@ -26,16 +26,40 @@ On macOS, allow microphone access for your terminal app or VS Code
 
 ## Run the demo
 
+In VS Code: open the folder, press `Cmd+Shift+D`, pick a configuration, press ▶.
+From a terminal:
+
 ```bash
-python demo.py                          # type commands, rule parser, live window
-python demo.py --voice                  # press Enter, speak, press Enter again
-python demo.py --voice --parser bert    # trained DistilBERT parser
-python demo.py --voice --language ru    # Russian test (Kazakh: --language kk, auto: --language auto)
+python check_setup.py --mic                     # check everything before a presentation
+python demo.py --voice --parser bert --game     # quest mode (below)
+python demo.py --voice --parser bert            # free play
+python demo.py --parser bert --game             # same, typed commands (backup if the mic fails)
+python demo.py --voice --parser qwen --language auto   # Russian / Kazakh (needs `ollama serve`)
 python demo.py --text "fetch the red ball" --seed 3 --gif robot.gif   # one command → GIF (Colab)
 ```
 
-Inside the demo: `new` = new map, `map` = list objects, `quit` = exit.
-Use `--planner bfs` to switch planners and `--level BabyAI-OpenDoor-v0` to change levels.
+The map stays the same between commands and the robot remembers where it is and what
+it holds, so commands can be chained: "pick up the red key", "go to the blue box", "put it down".
+If its hands are full, it puts the held object down first, in a place where it does not
+block a corridor or doorway.
+
+**Quest mode (`--game`).** Each map comes with a quest of 4 tasks, shown under the map
+and read out by the robot, for example:
+
+```
+1. Go to the green ball
+2. Open the yellow door
+3. Bring the red key to the blue box      ← pick it up, then go to the box
+4. Pick up the grey ball
+```
+
+Tasks are checked from the state of the world, so any wording that does the job counts.
+At the end the robot reports commands used vs. par (the minimum), robot steps, time and
+1–3 stars. In a simulation of 150 quests that follows the hints, all 150 are winnable.
+
+Inside the demo: Enter = speak, `task` = repeat the current task, `hint` = example command,
+`map` = objects and what the robot holds, `new` = new map / quest, `quit` = exit.
+Use `--tasks 6` for longer quests, `--planner bfs` to switch planners, `--level ...` to change levels.
 Every command is logged to `logs/demo.jsonl` (goal, status, failing stage, timings).
 
 ## Project layout
@@ -51,14 +75,15 @@ Every command is logged to `logs/demo.jsonl` (goal, status, failing stage, timin
 | `eval_planning.py` | A* vs BFS vs BabyAI expert bot | Person 4 |
 | `eval_parsers.py` | rules vs DistilBERT vs LLM accuracy | Person 2 / 4 |
 | `eval_voice.py`, `record_testset.py` | voice test set: WER, end-to-end success, failure causes | Person 1 / 4 |
-| `voicebot/agent.py`, `demo.py` | connects all stages, logging, live demo, GIFs | Person 5 |
+| `voicebot/agent.py`, `demo.py` | connects all stages, robot state, logging, live demo, GIFs | Person 5 |
+| `voicebot/game.py` | quest mode: task generation, progress, score | Person 5 |
 | `data/make_dataset.py` | labelled commands: BabyAI missions + paraphrases, 70/15/15 split | Person 2 |
 | `notebooks/colab.ipynb` | train DistilBERT on a Colab GPU, run evaluations, save GIFs | everyone |
 
 ## How it works
 
 **Goal.** Every parser outputs `Goal(action, obj_type, color, loc)`, for example
-`Goal("pickup", "ball", "red", None)`. Actions: `goto`, `pickup`, `open`.
+`Goal("pickup", "ball", "red", None)`. Actions: `goto`, `pickup`, `open`, `drop`.
 Locations ("the box on your left") are relative to the robot's starting pose, the same as in BabyAI.
 
 **Planning.** The robot cannot move sideways, so the search state is `(x, y, direction)`
@@ -126,11 +151,11 @@ at low effort. Every call costs money, so use `--limit` in `eval_parsers.py`.
 
 Command understanding (exact match = all four fields right):
 
-| Parser | test (n=855) | test_unseen (n=582) | RU/KK (n=25) | ms / command |
+| Parser | test (n=811) | test_unseen (n=565) | RU/KK (n=25) | ms / command |
 |---|---|---|---|---|
-| Rules | 98.6% | 56.7% | 100%* | 0.03 |
-| DistilBERT (3 epochs, CPU, ~90 s) | 99.8% | 93.1% | 0% | ~1.5 |
-| Qwen 2.5 3B, local (Ollama, few-shot prompt, no training) | 91.6% | 88.8% | 80% | ~300 |
+| Rules | 98.2% | 54.3% | 100%* | 0.04 |
+| DistilBERT (3 epochs, CPU, ~90 s) | 99.4% | 93.1% | 0% | ~1.2 |
+| Qwen 2.5 3B, local (Ollama, few-shot prompt, no training) | 96.1% | 90.3% | 76% | ~300 |
 | Claude (API) | run `eval_parsers.py --parsers llm --limit 200` | | | |
 
 \* The RU/KK rule vocabulary and the RU/KK test sentences were written by the same people,
@@ -147,5 +172,5 @@ only a 7×7 view and has to explore. That is why the bot takes more steps in mul
 
 ## Limits and future work
 
-Simulation only. One-step commands (go to, pick up, open). No reinforcement learning:
+Simulation only. One-step commands (go to, pick up, open, drop); multi-step goals are reached by chaining commands (quest mode). No reinforcement learning:
 it can be future work (for example, training a policy on BabyAI and comparing it with A*).

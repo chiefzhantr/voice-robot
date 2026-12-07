@@ -8,6 +8,7 @@ Actions:
 - "goto": move next to an object (go, move, walk, head, approach, reach, find ...)
 - "pickup": pick up and hold an object (pick up, grab, take, fetch, get, bring, collect ...)
 - "open": open a door
+- "drop": put down the object the robot is holding (drop, put it down, release ...); obj_type may be "none"
 Objects: ball, box, key, door. Map synonyms: sphere -> ball; crate, cube, chest -> box; gate -> door.
 Colors: red, green, blue, purple, yellow, grey (gray -> grey, violet -> purple).
 Locations, relative to the robot: front ("in front of you", "ahead"), behind, left, right.
@@ -23,9 +24,10 @@ Examples:
 "fetch the read bowl" -> {"action": "pickup", "obj_type": "ball", "color": "red", "loc": "none"}
 "иди к зелёной двери" -> {"action": "goto", "obj_type": "door", "color": "green", "loc": "none"}
 "ақ шарды ал" -> {"action": "pickup", "obj_type": "ball", "color": "none", "loc": "none"}
+"put it down" -> {"action": "drop", "obj_type": "none", "color": "none", "loc": "none"}
 "what time is it" -> {"action": "unknown", "obj_type": "none", "color": "none", "loc": "none"}
 
-Kazakh words: доп = ball, қорап = box, кілт = key, есік = door; бар = go to, ал = pick up, аш = open;
+Kazakh words: доп = ball, қорап = box, кілт = key, есік = door; бар = go to, ал = pick up, аш = open, қой = put down;
 қызыл = red, жасыл = green, көк = blue, күлгін = purple, сары = yellow, сұр = grey."""
 
 

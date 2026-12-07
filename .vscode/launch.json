@@ -2,33 +2,109 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Demo: voice (DistilBERT)",
-      "type": "debugpy", "request": "launch", "program": "demo.py",
-      "args": ["--voice", "--parser", "bert", "--seed", "1"],
-      "console": "integratedTerminal", "cwd": "${workspaceFolder}"
+      "name": "Game: quest by voice (DistilBERT)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--voice",
+        "--parser",
+        "bert",
+        "--game",
+        "--seed",
+        "7"
+      ]
     },
     {
-      "name": "Demo: typed commands (backup)",
-      "type": "debugpy", "request": "launch", "program": "demo.py",
-      "args": ["--parser", "bert", "--seed", "1"],
-      "console": "integratedTerminal", "cwd": "${workspaceFolder}"
+      "name": "Game: quest, typed (backup)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--parser",
+        "bert",
+        "--game",
+        "--seed",
+        "7"
+      ]
+    },
+    {
+      "name": "Free play: voice (DistilBERT)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "args": [
+        "--voice",
+        "--parser",
+        "bert",
+        "--seed",
+        "1"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Free play: typed (backup)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "args": [
+        "--parser",
+        "bert",
+        "--seed",
+        "1"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
     },
     {
       "name": "Demo: voice, Russian/Kazakh (Qwen)",
-      "type": "debugpy", "request": "launch", "program": "demo.py",
-      "args": ["--voice", "--parser", "qwen", "--language", "auto", "--seed", "1"],
-      "console": "integratedTerminal", "cwd": "${workspaceFolder}"
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "args": [
+        "--voice",
+        "--parser",
+        "qwen",
+        "--language",
+        "auto",
+        "--seed",
+        "1"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
     },
     {
       "name": "Demo: multi-room level",
-      "type": "debugpy", "request": "launch", "program": "demo.py",
-      "args": ["--voice", "--parser", "bert", "--level", "BabyAI-GoTo-v0", "--seed", "2"],
-      "console": "integratedTerminal", "cwd": "${workspaceFolder}"
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "args": [
+        "--voice",
+        "--parser",
+        "bert",
+        "--level",
+        "BabyAI-GoTo-v0",
+        "--seed",
+        "2"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
     },
     {
       "name": "Check setup before demo",
-      "type": "debugpy", "request": "launch", "program": "check_setup.py",
-      "args": ["--mic"], "console": "integratedTerminal", "cwd": "${workspaceFolder}"
+      "type": "debugpy",
+      "request": "launch",
+      "program": "check_setup.py",
+      "args": [
+        "--mic"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
     }
   ]
 }

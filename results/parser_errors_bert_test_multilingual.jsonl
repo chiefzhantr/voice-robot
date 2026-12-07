@@ -1,13 +1,13 @@
 {"text": "иди к красному мячу", "gold": {"action": "goto", "obj_type": "ball", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "подойди к синей коробке", "gold": {"action": "goto", "obj_type": "box", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
-{"text": "иди к жёлтому ключу", "gold": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "иди к жёлтому ключу", "gold": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
 {"text": "подойди к серой двери", "gold": {"action": "goto", "obj_type": "door", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "найди зелёный мяч", "gold": {"action": "goto", "obj_type": "ball", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "иди к фиолетовой коробке слева", "gold": {"action": "goto", "obj_type": "box", "color": "purple", "loc": "left"}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "возьми красный ключ", "gold": {"action": "pickup", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "подними синий мяч", "gold": {"action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "принеси зелёную коробку", "gold": {"action": "pickup", "obj_type": "box", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
-{"text": "возьми жёлтый мяч", "gold": {"action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "возьми жёлтый мяч", "gold": {"action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "grey", "loc": null}}
 {"text": "забери серый ключ", "gold": {"action": "pickup", "obj_type": "key", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "возьми коробку справа", "gold": {"action": "pickup", "obj_type": "box", "color": null, "loc": "right"}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "открой красную дверь", "gold": {"action": "open", "obj_type": "door", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
@@ -15,7 +15,7 @@
 {"text": "открой дверь впереди", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "қызыл допқа бар", "gold": {"action": "goto", "obj_type": "ball", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "көк қорапқа бар", "gold": {"action": "goto", "obj_type": "box", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
-{"text": "сары кілтке бар", "gold": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "сары кілтке бар", "gold": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
 {"text": "сұр есікке бар", "gold": {"action": "goto", "obj_type": "door", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "жасыл допты ал", "gold": {"action": "pickup", "obj_type": "ball", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "күлгін қорапты ал", "gold": {"action": "pickup", "obj_type": "box", "color": "purple", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}

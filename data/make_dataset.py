@@ -41,6 +41,11 @@ ACTION_TEMPLATES = {
         "go open {the} {obj}", "unlock {the} {obj}", "open up {the} {obj}",
         "go and open {the} {obj}", "i want {the} {obj} opened",
     ],
+    "drop": [
+        "drop {the} {obj}", "put down {the} {obj}", "put {the} {obj} down", "release {the} {obj}",
+        "let go of {the} {obj}", "please drop {the} {obj}", "drop it", "put it down",
+        "drop that", "release it", "you can drop it now", "let it go",
+    ],
 }
 
 # Kept out of train/val, used only in test_unseen.jsonl
@@ -49,6 +54,7 @@ UNSEEN_TEMPLATES = {
              "stand in front of {the} {obj}", "visit {the} {obj}"],
     "pickup": ["snatch {the} {obj}", "pick {the} {obj}", "hold {the} {obj}", "carry {the} {obj}"],
     "open": ["swing open {the} {obj}", "get {the} {obj} open"],
+    "drop": ["set {the} {obj} down", "leave {the} {obj} here", "set it down", "place it on the floor"],
 }
 
 COLORS = ["red", "green", "blue", "purple", "yellow", "grey"]
@@ -72,11 +78,15 @@ ASR_NOISE = {"red": ["read"], "ball": ["bowl", "all"], "box": ["blocks", "fox"],
 
 
 def make_example(rng: random.Random, templates: dict) -> dict:
-    action = rng.choices(["goto", "pickup", "open"], weights=[0.45, 0.4, 0.15])[0]
+    action = rng.choices(["goto", "pickup", "open", "drop"], weights=[0.4, 0.35, 0.13, 0.12])[0]
     obj = "door" if action == "open" else rng.choice(["ball", "box", "key", "door"] if action == "goto"
                                                      else ["ball", "box", "key"])
+    template = rng.choice(templates[action])
+    if action == "drop" and "{obj}" not in template:  # "drop it": no object mentioned
+        text = " ".join((rng.choice(FILLERS) + template).split())
+        return {"text": text, "action": "drop", "obj_type": None, "color": None, "loc": None}
     color = rng.choice(COLORS + [None])
-    loc = rng.choice(["front", "behind", "left", "right"]) if rng.random() < 0.2 else None
+    loc = rng.choice(["front", "behind", "left", "right"]) if rng.random() < 0.2 and action != "drop" else None
 
     words = []
     if color:
@@ -87,7 +97,7 @@ def make_example(rng: random.Random, templates: dict) -> dict:
         obj_phrase += " " + rng.choice(LOC_PHRASES[loc])
 
     the = rng.choice(["the", "the", "a", "that", "this", ""])
-    text = rng.choice(templates[action]).format(the=the, obj=obj_phrase)
+    text = template.format(the=the, obj=obj_phrase)
     text = rng.choice(FILLERS) + text
     text = " ".join(text.split())
     if rng.random() < 0.05:  # simulate an ASR mistake on one word
