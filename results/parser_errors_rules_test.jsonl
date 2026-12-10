@@ -1,15 +1,15 @@
-{"text": "um go and open that read door", "gold": {"action": "open", "obj_type": "door", "color": "red", "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": null}}
-{"text": "pick a blue key to your right up", "gold": {"action": "pickup", "obj_type": "key", "color": "blue", "loc": "right"}, "pred": {"action": "goto", "obj_type": "key", "color": "blue", "loc": "right"}}
-{"text": "take yellow all", "gold": {"action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": "yellow", "loc": null}}
-{"text": "grab the all", "gold": {"action": "pickup", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": null, "loc": null}}
-{"text": "now pick the grey ball behind you up", "gold": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": "behind"}, "pred": {"action": "goto", "obj_type": "ball", "color": "grey", "loc": "behind"}}
-{"text": "i want the blew door in front opened", "gold": {"action": "open", "obj_type": "door", "color": "blue", "loc": "front"}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
-{"text": "take this red fox", "gold": {"action": "pickup", "obj_type": "box", "color": "red", "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": "red", "loc": null}}
-{"text": "pick the red key behind you up", "gold": {"action": "pickup", "obj_type": "key", "color": "red", "loc": "behind"}, "pred": {"action": "goto", "obj_type": "key", "color": "red", "loc": "behind"}}
-{"text": "robot pick this blue key ahead of you up", "gold": {"action": "pickup", "obj_type": "key", "color": "blue", "loc": "front"}, "pred": {"action": "goto", "obj_type": "key", "color": "blue", "loc": "front"}}
-{"text": "hey robot go get blew key", "gold": {"action": "pickup", "obj_type": "key", "color": "blue", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": null, "loc": null}}
-{"text": "reach that read box", "gold": {"action": "goto", "obj_type": "box", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
-{"text": "can you grab the great sphere", "gold": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "ball", "color": null, "loc": null}}
-{"text": "please pick up that blue kee", "gold": {"action": "pickup", "obj_type": "key", "color": "blue", "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": "blue", "loc": null}}
-{"text": "robot can you grab that bowl", "gold": {"action": "pickup", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": null, "loc": null}}
-{"text": "navigate to this gray kee", "gold": {"action": "goto", "obj_type": "key", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": "grey", "loc": null}}
+{"text": "hey robot collect yellow all", "gold": {"action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": "yellow", "loc": null}}
+{"text": "pick this blue ball in front up", "gold": {"action": "pickup", "obj_type": "ball", "color": "blue", "loc": "front"}, "pred": {"action": "goto", "obj_type": "ball", "color": "blue", "loc": "front"}}
+{"text": "hey robot goal next to the yellow key", "gold": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}}
+{"text": "approach purple fox", "gold": {"action": "goto", "obj_type": "box", "color": "purple", "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": "purple", "loc": null}}
+{"text": "i want you to go to a gray fox", "gold": {"action": "goto", "obj_type": "box", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": "grey", "loc": null}}
+{"text": "unlock that grey dore", "gold": {"action": "open", "obj_type": "door", "color": "grey", "loc": null}, "pred": {"action": "open", "obj_type": null, "color": "grey", "loc": null}}
+{"text": "reach that green bowl", "gold": {"action": "goto", "obj_type": "ball", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": "green", "loc": null}}
+{"text": "goal get the blue key", "gold": {"action": "pickup", "obj_type": "key", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}}
+{"text": "now pick this sphere on the left up", "gold": {"action": "pickup", "obj_type": "ball", "color": null, "loc": "left"}, "pred": {"action": "goto", "obj_type": "ball", "color": null, "loc": "left"}}
+{"text": "move to blue blocks", "gold": {"action": "goto", "obj_type": "box", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": null, "color": "blue", "loc": null}}
+{"text": "now go get the great sphere on your left", "gold": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": "left"}, "pred": {"action": "pickup", "obj_type": "ball", "color": null, "loc": "left"}}
+{"text": "move to a kee behind you", "gold": {"action": "goto", "obj_type": "key", "color": null, "loc": "behind"}, "pred": {"action": "goto", "obj_type": null, "color": null, "loc": "behind"}}
+{"text": "pick that gray ball to your right up", "gold": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": "right"}, "pred": {"action": "goto", "obj_type": "ball", "color": "grey", "loc": "right"}}
+{"text": "goal and pick up that yellow ball", "gold": {"action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}}
+{"text": "i need this yellow fox pick it up", "gold": {"action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": "yellow", "loc": null}}

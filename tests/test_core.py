@@ -80,20 +80,41 @@ def test_commands_chain_on_one_map():
     assert agent.run(env, "drop it").status == "nothing_to_do"
 
 
-def test_quests_are_winnable():
-    import random
+@pytest.mark.parametrize("level", [1, 2, 3, 4])
+def test_every_level_can_be_won(level):
+    from voicebot.game import solve
 
-    from voicebot.game import Quest, generate_quest
+    for seed in range(10):
+        used = solve(level, seed)
+        assert used[-1] != "<failed>", (level, seed, used)
 
-    for seed in range(15):
-        env = make_env("BabyAI-GoTo-v0", render_mode=None)
-        env.reset(seed=seed)
-        env.unwrapped.max_steps = 10**9
-        q = Quest(generate_quest(env, 4, random.Random(seed)))
-        assert len(q.tasks) == 4
-        for _ in range(10):
-            if q.done:
-                break
-            for cmd in q.hint().removeprefix("Try: ").rstrip(".").split(", then: "):
-                q.update(env, RobotAgent(P).run(env, cmd))
-        assert q.done, (seed, [t.text() for t in q.tasks])
+
+def test_locked_door_needs_its_key():
+    from voicebot.levels import make_level
+
+    env = make_level(1, seed=1)
+    agent = RobotAgent(P)
+    color = next(c.color for c in env.grid.grid if c is not None and c.type == "door")
+    log = agent.run(env, "go to the goal")
+    assert log.status == "locked" and f"need the {color} key" in log.reply
+    assert agent.run(env, f"pick up the {color} key").status == "success"
+    assert agent.run(env, f"open the {color} door").status == "success"
+
+
+def test_key_hidden_in_box():
+    from voicebot.levels import make_level
+
+    env = make_level(2, seed=3)
+    agent = RobotAgent(P)
+    box = next(c for c in env.grid.grid if c is not None and c.type == "box" and c.contains is not None)
+    log = agent.run(env, f"open the {box.color} box")
+    assert log.status == "success" and f"{box.contains.color} key inside" in log.reply
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("go to the goal", Goal("goto", "goal")),
+    ("head to the green square", Goal("goto", "goal")),
+    ("open the yellow box", Goal("open", "box", "yellow")),
+])
+def test_rule_parser_goal_and_box(text, expected):
+    assert P.parse(text) == expected

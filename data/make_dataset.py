@@ -64,6 +64,7 @@ OBJ_SYNONYMS = {
     "box": ["box", "box", "box", "crate", "cube"],
     "key": ["key"],
     "door": ["door", "door", "door", "gate"],
+    "goal": ["goal", "goal", "goal", "exit", "finish", "finish line", "green square"],
 }
 LOC_PHRASES = {
     "front": ["in front of you", "ahead of you", "in front"],
@@ -79,14 +80,20 @@ ASR_NOISE = {"red": ["read"], "ball": ["bowl", "all"], "box": ["blocks", "fox"],
 
 def make_example(rng: random.Random, templates: dict) -> dict:
     action = rng.choices(["goto", "pickup", "open", "drop"], weights=[0.4, 0.35, 0.13, 0.12])[0]
-    obj = "door" if action == "open" else rng.choice(["ball", "box", "key", "door"] if action == "goto"
-                                                     else ["ball", "box", "key"])
+    if action == "open":
+        obj = "door" if rng.random() < 0.75 else "box"  # "open the box" shows what is inside
+    elif action == "goto":
+        obj = rng.choice(["ball", "box", "key", "door", "goal"])
+    else:
+        obj = rng.choice(["ball", "box", "key"])
     template = rng.choice(templates[action])
     if action == "drop" and "{obj}" not in template:  # "drop it": no object mentioned
         text = " ".join((rng.choice(FILLERS) + template).split())
         return {"text": text, "action": "drop", "obj_type": None, "color": None, "loc": None}
     color = rng.choice(COLORS + [None])
     loc = rng.choice(["front", "behind", "left", "right"]) if rng.random() < 0.2 and action != "drop" else None
+    if obj == "goal":  # the goal has no colour or location ("the green square" is its name)
+        color, loc = None, None
 
     words = []
     if color:
@@ -96,7 +103,7 @@ def make_example(rng: random.Random, templates: dict) -> dict:
     if loc:
         obj_phrase += " " + rng.choice(LOC_PHRASES[loc])
 
-    the = rng.choice(["the", "the", "a", "that", "this", ""])
+    the = "the" if obj == "goal" else rng.choice(["the", "the", "a", "that", "this", ""])
     text = template.format(the=the, obj=obj_phrase)
     text = rng.choice(FILLERS) + text
     text = " ".join(text.split())

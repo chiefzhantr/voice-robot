@@ -1,811 +1,795 @@
-{"text": "please pick up grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "please go to the purple key behind you", "action": "goto", "obj_type": "key", "color": "purple", "loc": "behind"}
-{"text": "robot travel to this blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "can you open blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "head to purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "now unlock violet gate on your left", "action": "open", "obj_type": "door", "color": "purple", "loc": "left"}
-{"text": "head to the red door behind you", "action": "goto", "obj_type": "door", "color": "red", "loc": "behind"}
-{"text": "now approach a purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "head towards this red key in front", "action": "goto", "obj_type": "key", "color": "red", "loc": "front"}
-{"text": "um pick a yellow ball up", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "hey robot i want you to go to this blue gate", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "okay bring me that green sphere", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "bring me that yellow crate on your left", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "left"}
-{"text": "um please go to that yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "okay the blue ball go there", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "okay approach this yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "robot please go to the ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
-{"text": "fetch a blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "now go get the yellow ball ahead of you", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": "front"}
-{"text": "now head towards that key in front", "action": "goto", "obj_type": "key", "color": null, "loc": "front"}
-{"text": "now go get red ball on your left", "action": "pickup", "obj_type": "ball", "color": "red", "loc": "left"}
-{"text": "now retrieve a yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "head to the yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "open that green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "okay travel to that yellow key ahead of you", "action": "goto", "obj_type": "key", "color": "yellow", "loc": "front"}
-{"text": "hey robot go and pick up this key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "the red box behind go there", "action": "goto", "obj_type": "box", "color": "red", "loc": "behind"}
-{"text": "okay i want the yellow gate opened", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "bring me yellow box to your left", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "left"}
-{"text": "please pick up gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "now pick that purple key up", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "um get the purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "now reach the blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "um fetch that key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "blue sphere behind you go there", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "behind"}
-{"text": "hey robot unlock that blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "get red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "okay please open this red gate", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "um the green door ahead of you go there", "action": "goto", "obj_type": "door", "color": "green", "loc": "front"}
-{"text": "okay that grey key go there", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot walk to purple crate", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "now you can drop it now", "action": "drop", "obj_type": null, "color": null, "loc": null}
-{"text": "okay get box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
-{"text": "um grab this yellow box behind", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "behind"}
-{"text": "robot head towards a red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "go and pick up yellow key to your right", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": "right"}
-{"text": "um go open that door", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "robot pick the key up", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "okay find this blue gate", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "now get the green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
-{"text": "okay lift a green box ahead of you", "action": "pickup", "obj_type": "box", "color": "green", "loc": "front"}
-{"text": "please open a door in front of you", "action": "open", "obj_type": "door", "color": null, "loc": "front"}
-{"text": "a purple ball in front of you go there", "action": "goto", "obj_type": "ball", "color": "purple", "loc": "front"}
-{"text": "walk to the red sphere", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "robot bring me key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "robot walk to green crate in front", "action": "goto", "obj_type": "box", "color": "green", "loc": "front"}
-{"text": "hey robot go next to this green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "robot head to that blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "box go there", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "um go next to red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "robot get key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "hey robot go get blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "robot fetch a purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "now get the green key behind", "action": "pickup", "obj_type": "key", "color": "green", "loc": "behind"}
-{"text": "lift a yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "now collect a yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "robot go and open this grey door behind you", "action": "open", "obj_type": "door", "color": "grey", "loc": "behind"}
-{"text": "hey robot go get red ball on your right", "action": "pickup", "obj_type": "ball", "color": "red", "loc": "right"}
-{"text": "now take that violet key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "find this red box behind you", "action": "goto", "obj_type": "box", "color": "red", "loc": "behind"}
-{"text": "hey robot pick up the red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "i want you to go to that red cube", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "go open the yellow door on the right", "action": "open", "obj_type": "door", "color": "yellow", "loc": "right"}
-{"text": "now fetch blue cube", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "hey robot can you go to a gray box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "now walk to the gate", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "hey robot put down gray sphere", "action": "drop", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "robot reach the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "release this key", "action": "drop", "obj_type": "key", "color": null, "loc": null}
-{"text": "um find this red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "robot pick the red key up", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "now find a yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "now please pick up the purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "hey robot head towards this yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "open up this green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "go to a grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "travel to this door ahead of you", "action": "goto", "obj_type": "door", "color": null, "loc": "front"}
-{"text": "um retrieve this blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "now release blue ball", "action": "drop", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "navigate to the gray key to your right", "action": "goto", "obj_type": "key", "color": "grey", "loc": "right"}
-{"text": "um go and open that read door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "now go get this key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "okay walk to door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "open the red door behind you", "action": "open", "obj_type": "door", "color": "red", "loc": "behind"}
-{"text": "okay grab purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "hey robot unlock this blue gate", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "um please pick up a yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "hey robot walk to that yellow gate ahead of you", "action": "goto", "obj_type": "door", "color": "yellow", "loc": "front"}
-{"text": "um go and pick up the grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "hey robot that green cube go there", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
-{"text": "okay go next to the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "drive to red crate", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "now move towards red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "unlock that violet door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "hey robot approach this green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "open up that gray door in front", "action": "open", "obj_type": "door", "color": "grey", "loc": "front"}
-{"text": "okay approach a blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "retrieve a violet crate on your left", "action": "pickup", "obj_type": "box", "color": "purple", "loc": "left"}
-{"text": "okay reach a blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "go over to the blue crate", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "robot can you grab a grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "okay lift this green cube", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "get that key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "um open that green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "hey robot move to the red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "um i need the red box pick it up", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "now grab a red key ahead of you", "action": "pickup", "obj_type": "key", "color": "red", "loc": "front"}
-{"text": "open that gray door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "go over to the purple door on the left", "action": "goto", "obj_type": "door", "color": "purple", "loc": "left"}
-{"text": "now drive to this purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "go next to a blue sphere", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "robot approach a grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot go to that yellow box on the left", "action": "goto", "obj_type": "box", "color": "yellow", "loc": "left"}
-{"text": "um go to that yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "retrieve blue ball ahead of you", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": "front"}
-{"text": "please pick up this blue cube", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "robot walk to blue gate", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "i want you to go to grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "retrieve that green cube behind", "action": "pickup", "obj_type": "box", "color": "green", "loc": "behind"}
-{"text": "go to the gray box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "um please go to the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "robot head towards this purple gate to your left", "action": "goto", "obj_type": "door", "color": "purple", "loc": "left"}
-{"text": "hey robot fetch red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "okay i want you to go to the grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "robot head towards that yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "please open a gray door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "robot pick that purple box up", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "now can you go to that gray ball behind you", "action": "goto", "obj_type": "ball", "color": "grey", "loc": "behind"}
-{"text": "take a gray ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "robot drive to that green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "hey robot fetch the blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "hey robot pick up the grey ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "hey robot retrieve a blue sphere", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "um this blue key go there", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "okay release it", "action": "drop", "obj_type": null, "color": null, "loc": null}
-{"text": "please pick up red sphere", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "robot get the red key on your right", "action": "pickup", "obj_type": "key", "color": "red", "loc": "right"}
-{"text": "go and open the blue door to your left", "action": "open", "obj_type": "door", "color": "blue", "loc": "left"}
-{"text": "okay go get this green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "hey robot go and pick up that violet cube", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "go get a violet box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "please go to a purple ball in front of you", "action": "goto", "obj_type": "ball", "color": "purple", "loc": "front"}
-{"text": "hey robot go open this red door on the left", "action": "open", "obj_type": "door", "color": "red", "loc": "left"}
-{"text": "put the blue key down", "action": "drop", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "hey robot go to a crate ahead of you", "action": "goto", "obj_type": "box", "color": null, "loc": "front"}
-{"text": "hey robot please go to a yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "hey robot please go to this red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "i want you to go to the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "that yellow ball go there", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "okay get the grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "okay drop that", "action": "drop", "obj_type": null, "color": null, "loc": null}
-{"text": "pick a blue key to your right up", "action": "pickup", "obj_type": "key", "color": "blue", "loc": "right"}
-{"text": "move towards the purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "hey robot put down that ball", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
-{"text": "put the ball down", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
-{"text": "get the red sphere", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "robot bring me the green box behind you", "action": "pickup", "obj_type": "box", "color": "green", "loc": "behind"}
-{"text": "bring me the yellow crate behind", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "behind"}
-{"text": "okay get this purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "i need purple ball pick it up", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "take yellow all", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "um get a sphere", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "let go of the ball", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
-{"text": "head towards the purple cube", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "um take ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "reach this key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
-{"text": "okay find purple key on your left", "action": "goto", "obj_type": "key", "color": "purple", "loc": "left"}
-{"text": "grab the all", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "put this blue key down", "action": "drop", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "um unlock this blue gate", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "head towards the purple sphere", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "go and pick up the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "now go next to grey door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "now pick red ball up", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "fetch the red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "robot i want you to go to a red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "please drop a blue box", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "now approach the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "hey robot lift that violet ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "retrieve a green sphere", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "okay please open that blue gate", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "please open a blue door behind", "action": "open", "obj_type": "door", "color": "blue", "loc": "behind"}
-{"text": "go next to a green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "grab blue key to your left", "action": "pickup", "obj_type": "key", "color": "blue", "loc": "left"}
-{"text": "go over to a gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot can you grab the yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "please drop a green key", "action": "drop", "obj_type": "key", "color": "green", "loc": null}
-{"text": "now retrieve the red ball in front", "action": "pickup", "obj_type": "ball", "color": "red", "loc": "front"}
-{"text": "um get the gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "can you go to the gray box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "hey robot go get a sphere", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "go over to that grey door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "okay open up that blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "now can you go to the grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "unlock the blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "okay can you grab that purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "head towards a green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "pick up a red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "okay go over to that gray key ahead of you", "action": "goto", "obj_type": "key", "color": "grey", "loc": "front"}
-{"text": "now pick the grey ball behind you up", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "behind"}
-{"text": "um put down yellow ball", "action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "um that red key go there", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "approach this purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "go over to that blue box on your left", "action": "goto", "obj_type": "box", "color": "blue", "loc": "left"}
-{"text": "hey robot please pick up a blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "unlock the violet door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "now go over to gray crate", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "please pick up that blue key to your right", "action": "pickup", "obj_type": "key", "color": "blue", "loc": "right"}
-{"text": "robot drive to a blue ball ahead of you", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "front"}
-{"text": "robot i want you to go to this green ball behind you", "action": "goto", "obj_type": "ball", "color": "green", "loc": "behind"}
-{"text": "um walk to gate", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "please drop the blue ball", "action": "drop", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "i want the blew door in front opened", "action": "open", "obj_type": "door", "color": "blue", "loc": "front"}
-{"text": "okay put the red box down", "action": "drop", "obj_type": "box", "color": "red", "loc": null}
-{"text": "go open the yellow door behind", "action": "open", "obj_type": "door", "color": "yellow", "loc": "behind"}
-{"text": "i need the crate pick it up", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
-{"text": "pick up the blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "um go over to this blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "i want that door opened", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "hey robot pick a red key up", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "okay open up a green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "hey robot bring me blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "hey robot i need this gray key pick it up", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "now walk to this yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "hey robot please pick up green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
-{"text": "now get the red box", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "hey robot i need the purple ball behind you pick it up", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": "behind"}
-{"text": "um can you grab the grey ball on the left", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "left"}
-{"text": "move to this gray door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "um bring me purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "okay navigate to gate", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "hey robot travel to a blue crate behind you", "action": "goto", "obj_type": "box", "color": "blue", "loc": "behind"}
-{"text": "hey robot head to the violet key behind you", "action": "goto", "obj_type": "key", "color": "purple", "loc": "behind"}
-{"text": "now lift the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "lift that blue sphere", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "now find a red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "now head to the crate", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "take the ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "move towards the violet sphere on the left", "action": "goto", "obj_type": "ball", "color": "purple", "loc": "left"}
-{"text": "now open up a green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "can you go to the purple sphere", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "robot bring me a purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "take that purple crate", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "okay head towards this gate", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "now please goal to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
-{"text": "hey robot release grey box", "action": "drop", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "okay put down this gray crate", "action": "drop", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "hey robot please open the violet gate", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "okay take that red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "um get a red cube to your right", "action": "pickup", "obj_type": "box", "color": "red", "loc": "right"}
-{"text": "pick up that sphere", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "hey robot head towards this red crate", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "get this yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "now release the key", "action": "drop", "obj_type": "key", "color": null, "loc": null}
-{"text": "robot open the blue door in front", "action": "open", "obj_type": "door", "color": "blue", "loc": "front"}
-{"text": "now get this green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "okay go to the grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "can you grab the yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "get the blue sphere", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "robot fetch that green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "now unlock the gate to your left", "action": "open", "obj_type": "door", "color": null, "loc": "left"}
-{"text": "robot reach that blue box on the right", "action": "goto", "obj_type": "box", "color": "blue", "loc": "right"}
-{"text": "please pick up this purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "robot i want the red door opened", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "um drop a violet box", "action": "drop", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "robot put that purple ball down", "action": "drop", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "hey robot lift a gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "okay pick this purple box up", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "bring me the green crate to your left", "action": "pickup", "obj_type": "box", "color": "green", "loc": "left"}
-{"text": "please go to that red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "um navigate to the yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "go open a grey door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "collect the blue box on your left", "action": "pickup", "obj_type": "box", "color": "blue", "loc": "left"}
-{"text": "robot i want the purple door ahead of you opened", "action": "open", "obj_type": "door", "color": "purple", "loc": "front"}
-{"text": "can you grab a purple key behind you", "action": "pickup", "obj_type": "key", "color": "purple", "loc": "behind"}
-{"text": "robot reach a blue crate", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "lift the grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "um navigate to the yellow ball on the right", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": "right"}
-{"text": "go get sphere", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "take purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "open up the gray door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "travel to yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "go open this red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "okay unlock the green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "robot lift a yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "okay reach the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "um i want you to go to green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "lift purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "can you go to blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "now go over to the gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "i want the blue door opened", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "hey robot go to this yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "um drive to that yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "unlock that blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "reach the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "um open up that green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "now go next to the door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "okay lift the red box", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "um move to key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
-{"text": "um can you grab this violet key on the right", "action": "pickup", "obj_type": "key", "color": "purple", "loc": "right"}
-{"text": "um please go to the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "robot unlock the red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "now can you grab this yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "okay can you grab blue cube ahead of you", "action": "pickup", "obj_type": "box", "color": "blue", "loc": "front"}
-{"text": "bring me a box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
-{"text": "travel to this gray ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "please open this red gate", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "navigate to a yellow sphere", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "robot open the door", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "go over to the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "reach this grey key on your right", "action": "goto", "obj_type": "key", "color": "grey", "loc": "right"}
-{"text": "drive to a red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "now head to a blue crate", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "okay travel to the grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "that green key go there", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "um go open this green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "drop that yellow key", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "um pick up yellow cube in front", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "front"}
-{"text": "pick up the grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "pick up green cube", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "um go next to a yellow gate behind", "action": "goto", "obj_type": "door", "color": "yellow", "loc": "behind"}
-{"text": "robot head towards the ball on the right", "action": "goto", "obj_type": "ball", "color": null, "loc": "right"}
-{"text": "okay head to green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "go and pick up a purple crate", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "robot pick up that green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "i need the yellow box pick it up", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "head to that green cube", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
-{"text": "robot go to this grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "take grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "okay go get this crate", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
-{"text": "okay go next to a red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "now reach the grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "collect the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "okay pick up the yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "robot move towards the purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "please drop that purple ball", "action": "drop", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "navigate to the green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "a green key go there", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "now drive to blue sphere", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "um travel to the gray box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "okay retrieve this blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "okay move towards that purple gate", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "um please pick up a key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "robot grab the box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
-{"text": "hey robot i want a blue gate opened", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "reach the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "can you grab that green ball to your left", "action": "pickup", "obj_type": "ball", "color": "green", "loc": "left"}
-{"text": "please open this grey door ahead of you", "action": "open", "obj_type": "door", "color": "grey", "loc": "front"}
-{"text": "navigate to this green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "hey robot go open this red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "um drop the yellow key", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "retrieve violet box on the right", "action": "pickup", "obj_type": "box", "color": "purple", "loc": "right"}
-{"text": "um go to the green key in front", "action": "goto", "obj_type": "key", "color": "green", "loc": "front"}
-{"text": "move to that red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "unlock grey door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "um find red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "move to this purple cube", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "robot please pick up a blue key on your right", "action": "pickup", "obj_type": "key", "color": "blue", "loc": "right"}
-{"text": "um bring me that red box", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "can you go to red box behind", "action": "goto", "obj_type": "box", "color": "red", "loc": "behind"}
-{"text": "go open the purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "please open a violet door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "robot go next to the blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "robot please open that yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "the gray key go there", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "now please open violet door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "okay move towards the grey gate", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "please go to that yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "i want you to go to this green cube to your right", "action": "goto", "obj_type": "box", "color": "green", "loc": "right"}
-{"text": "okay get this red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "okay open up this violet door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "robot go over to the violet ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "um head to a blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "um release the blue key", "action": "drop", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "retrieve a green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "robot please go to the gray sphere", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "now fetch the sphere", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "hey robot put down that blue cube", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "um open the green gate behind", "action": "open", "obj_type": "door", "color": "green", "loc": "behind"}
-{"text": "pick up the ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "move to this door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "walk to the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "robot pick up a yellow box to your right", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "right"}
-{"text": "hey robot travel to the ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
-{"text": "okay get this key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "can you open that door in front", "action": "open", "obj_type": "door", "color": null, "loc": "front"}
-{"text": "i want you to go to grey sphere", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "robot please go to key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
-{"text": "head towards green key on your left", "action": "goto", "obj_type": "key", "color": "green", "loc": "left"}
-{"text": "pick red ball up", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "put down that red ball", "action": "drop", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "head to the purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "go open that green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "head towards that grey gate behind", "action": "goto", "obj_type": "door", "color": "grey", "loc": "behind"}
-{"text": "hey robot lift the red crate", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "retrieve a gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot take the key to your left", "action": "pickup", "obj_type": "key", "color": null, "loc": "left"}
-{"text": "grab this green key behind you", "action": "pickup", "obj_type": "key", "color": "green", "loc": "behind"}
-{"text": "okay go to that yellow key to your right", "action": "goto", "obj_type": "key", "color": "yellow", "loc": "right"}
-{"text": "hey robot i need that gray key pick it up", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "um release this yellow sphere", "action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "now pick up red key behind you", "action": "pickup", "obj_type": "key", "color": "red", "loc": "behind"}
-{"text": "okay can you go to this grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "um navigate to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
-{"text": "approach the blue key on your right", "action": "goto", "obj_type": "key", "color": "blue", "loc": "right"}
-{"text": "now drive to red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "release the blue crate", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "now open up the blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "can you open this red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "can you grab the purple ball in front of you", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": "front"}
-{"text": "okay i want you to go to the yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "a gray box go there", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "please go to the box", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "okay drive to this red crate", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "can you go to yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "um unlock a green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "robot go next to a door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "now unlock yellow gate on the right", "action": "open", "obj_type": "door", "color": "yellow", "loc": "right"}
-{"text": "take a yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "okay pick that ball up", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "grab blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "can you grab this box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
-{"text": "let go of the yellow key", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "pick key in front up", "action": "pickup", "obj_type": "key", "color": null, "loc": "front"}
-{"text": "um get the yellow cube on the right", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "right"}
-{"text": "please open door", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "please pick up that blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "hey robot walk to a yellow door on your left", "action": "goto", "obj_type": "door", "color": "yellow", "loc": "left"}
-{"text": "okay unlock violet door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "drive to the green gate to your left", "action": "goto", "obj_type": "door", "color": "green", "loc": "left"}
-{"text": "hey robot go and open the gray gate on your right", "action": "open", "obj_type": "door", "color": "grey", "loc": "right"}
-{"text": "hey robot get that blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "okay lift a yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "pick purple box up", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "please open this purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "please drop the yellow key", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "hey robot unlock the green door on your left", "action": "open", "obj_type": "door", "color": "green", "loc": "left"}
-{"text": "okay head towards the grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "hey robot please drop a box", "action": "drop", "obj_type": "box", "color": null, "loc": null}
-{"text": "collect red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "um please drop the yellow key", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "go and pick up a crate behind", "action": "pickup", "obj_type": "box", "color": null, "loc": "behind"}
-{"text": "find that red sphere", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "robot approach a grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "okay head towards this gray door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "okay navigate to the grey door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "hey robot go to a red sphere", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "um take the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "um lift that gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "robot i want yellow gate opened", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "now go and open that grey door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "drive to that sphere", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
-{"text": "now can you go to green ball on your right", "action": "goto", "obj_type": "ball", "color": "green", "loc": "right"}
-{"text": "can you go to the gray gate", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "approach this green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "grab the grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "okay can you go to the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "um fetch this green sphere", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "move towards the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "get key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "okay travel to this purple crate", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "open the purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "go to this purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "robot go to purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "hey robot drop a blue box", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "robot unlock the gate", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "now go and pick up the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "go to this purple door on the left", "action": "goto", "obj_type": "door", "color": "purple", "loc": "left"}
-{"text": "robot head towards ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
-{"text": "um take that grey ball behind you", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "behind"}
-{"text": "um i want you to go to the purple door behind", "action": "goto", "obj_type": "door", "color": "purple", "loc": "behind"}
-{"text": "find a yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "approach this blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "head to that blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "now go get a green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
-{"text": "i want that purple gate opened", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "now i want you to go to the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "i want you to go to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
-{"text": "can you open blue door behind", "action": "open", "obj_type": "door", "color": "blue", "loc": "behind"}
-{"text": "um go and open that blue gate", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "go and pick up this grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "pick up that yellow ball behind you", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": "behind"}
-{"text": "robot can you grab a violet ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "drive to the blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "hey robot please go to a ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
-{"text": "now go over to blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "um pick that blue cube up", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "pick up the blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "now navigate to this violet ball on your right", "action": "goto", "obj_type": "ball", "color": "purple", "loc": "right"}
-{"text": "um can you go to green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "please go to a grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "okay this green gate go there", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "hey robot go to the yellow ball behind you", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": "behind"}
-{"text": "robot head to that green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "hey robot go and open a yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "move towards this red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "go to the green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "now release the green crate", "action": "drop", "obj_type": "box", "color": "green", "loc": null}
-{"text": "okay please pick up the purple cube", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "go get grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "robot i want you to go to a yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "please pick up this blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "go next to the red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "move towards this grey door behind you", "action": "goto", "obj_type": "door", "color": "grey", "loc": "behind"}
-{"text": "now walk to the blue crate", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "please drop the yellow cube", "action": "drop", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "hey robot go to that gray crate", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "robot move to the green crate", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
-{"text": "now retrieve the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "robot please go to that gray door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "go to this gray key on the right", "action": "goto", "obj_type": "key", "color": "grey", "loc": "right"}
-{"text": "um i need a red key pick it up", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "put the key down", "action": "drop", "obj_type": "key", "color": null, "loc": null}
-{"text": "okay can you grab the grey ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "travel to that ball on the right", "action": "goto", "obj_type": "ball", "color": null, "loc": "right"}
-{"text": "now bring me red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "walk to that ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
-{"text": "robot take a red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "um go and pick up the blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "reach purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "okay collect the yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "bring me a gray key behind", "action": "pickup", "obj_type": "key", "color": "grey", "loc": "behind"}
-{"text": "hey robot go and pick up that ball behind", "action": "pickup", "obj_type": "ball", "color": null, "loc": "behind"}
-{"text": "can you go to the box", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "head towards the gray door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "okay head towards that red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "hey robot get a yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "travel to this red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "robot head towards the purple cube", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "can you open this grey door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "um let go of that red ball", "action": "drop", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "go to a red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "drive to that ball on your left", "action": "goto", "obj_type": "ball", "color": null, "loc": "left"}
-{"text": "go over to a red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "travel to a crate", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "okay collect a green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
-{"text": "head to a green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "robot head to the red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "reach the grey sphere", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "fetch the yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "now head to gray ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "reach the red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "go and pick up blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "robot collect the purple sphere", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "robot please pick up the blue crate", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "walk to grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "please pick up the green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
-{"text": "i want this red door opened", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "hey robot pick the purple ball up", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "reach grey ball behind you", "action": "goto", "obj_type": "ball", "color": "grey", "loc": "behind"}
-{"text": "robot travel to this yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "hey robot go to this crate", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "okay move to the red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "okay lift this red sphere", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "please open the green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "find a crate behind", "action": "goto", "obj_type": "box", "color": null, "loc": "behind"}
-{"text": "please open this yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "robot please open this gray door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "um go to green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "now drive to a green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "okay grab that green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "okay retrieve the key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "go get a violet box ahead of you", "action": "pickup", "obj_type": "box", "color": "purple", "loc": "front"}
-{"text": "lift that yellow cube", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "okay go to the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "now open up a blue door behind you", "action": "open", "obj_type": "door", "color": "blue", "loc": "behind"}
-{"text": "hey robot the grey ball go there", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "now collect this ball ahead of you", "action": "pickup", "obj_type": "ball", "color": null, "loc": "front"}
-{"text": "okay go open this purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "go next to that gray ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "now head to the green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "please pick up gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "head to purple gate", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "robot grab a blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "take this red fox", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "navigate to a violet box", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "go to the purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "can you grab that green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "robot the red cube behind go there", "action": "goto", "obj_type": "box", "color": "red", "loc": "behind"}
-{"text": "now drive to purple door ahead of you", "action": "goto", "obj_type": "door", "color": "purple", "loc": "front"}
-{"text": "okay please pick up this blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "a cube go there", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "robot go to red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "okay move to a yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "drop the green cube", "action": "drop", "obj_type": "box", "color": "green", "loc": null}
-{"text": "pick the red key behind you up", "action": "pickup", "obj_type": "key", "color": "red", "loc": "behind"}
-{"text": "okay open up the yellow gate", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "now collect that red cube", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "please pick up a blue cube", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "hey robot unlock a blue door on the left", "action": "open", "obj_type": "door", "color": "blue", "loc": "left"}
-{"text": "hey robot retrieve this yellow crate behind you", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "behind"}
-{"text": "hey robot move towards this purple door ahead of you", "action": "goto", "obj_type": "door", "color": "purple", "loc": "front"}
-{"text": "robot go to a blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "robot open up that red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "hey robot i want you to go to that grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "now unlock purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "a violet cube go there", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "okay go over to that grey ball on your right", "action": "goto", "obj_type": "ball", "color": "grey", "loc": "right"}
-{"text": "collect yellow cube", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "i want this green door opened", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "release the crate", "action": "drop", "obj_type": "box", "color": null, "loc": null}
-{"text": "um please pick up the yellow ball in front", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": "front"}
-{"text": "um i want you to go to this violet key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "robot let go of a ball", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
-{"text": "okay let go of ball", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
-{"text": "go next to the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "can you go to this green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "go next to a purple sphere", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "hey robot take the blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "um i need a red box to your left pick it up", "action": "pickup", "obj_type": "box", "color": "red", "loc": "left"}
-{"text": "now put this blue ball down", "action": "drop", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "robot get this key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "now that red sphere go there", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "lift this sphere", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "open up that door in front", "action": "open", "obj_type": "door", "color": null, "loc": "front"}
-{"text": "now find that red door behind", "action": "goto", "obj_type": "door", "color": "red", "loc": "behind"}
-{"text": "robot please go to the green crate to your right", "action": "goto", "obj_type": "box", "color": "green", "loc": "right"}
-{"text": "collect this red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "robot fetch the blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "go get that purple key in front", "action": "pickup", "obj_type": "key", "color": "purple", "loc": "front"}
-{"text": "okay head to a green sphere", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "lift crate behind you", "action": "pickup", "obj_type": "box", "color": null, "loc": "behind"}
-{"text": "okay retrieve this red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "go next to the red cube on your left", "action": "goto", "obj_type": "box", "color": "red", "loc": "left"}
-{"text": "robot go to the purple key on the left", "action": "goto", "obj_type": "key", "color": "purple", "loc": "left"}
-{"text": "drive to the gate", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "robot pick this blue key ahead of you up", "action": "pickup", "obj_type": "key", "color": "blue", "loc": "front"}
-{"text": "travel to a yellow gate", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "now i want a door opened", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "pick up a ball behind you", "action": "pickup", "obj_type": "ball", "color": null, "loc": "behind"}
-{"text": "travel to the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "move towards gray key on your right", "action": "goto", "obj_type": "key", "color": "grey", "loc": "right"}
-{"text": "hey robot go get blew key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "hey robot walk to a key on the left", "action": "goto", "obj_type": "key", "color": null, "loc": "left"}
-{"text": "move towards the blue ball on your right", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "right"}
-{"text": "i want you to go to a blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "go get a green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "pick up red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "open that grey gate on the right", "action": "open", "obj_type": "door", "color": "grey", "loc": "right"}
-{"text": "go over to the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "okay head towards this yellow ball on the left", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": "left"}
-{"text": "robot head to blue door on your right", "action": "goto", "obj_type": "door", "color": "blue", "loc": "right"}
-{"text": "hey robot retrieve a key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "okay can you go to the blue door behind you", "action": "goto", "obj_type": "door", "color": "blue", "loc": "behind"}
-{"text": "approach a red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "travel to the red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "okay approach the purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "go to a grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "fetch that green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "i need that green ball pick it up", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "hey robot approach that red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "now pick up a blue cube in front", "action": "pickup", "obj_type": "box", "color": "blue", "loc": "front"}
-{"text": "hey robot go and pick up this box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
-{"text": "robot open the grey gate on your right", "action": "open", "obj_type": "door", "color": "grey", "loc": "right"}
-{"text": "go to the grey door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "head towards this yellow cube", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "please go to this green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "please pick up that gray key behind", "action": "pickup", "obj_type": "key", "color": "grey", "loc": "behind"}
-{"text": "reach that read box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
-{"text": "can you grab the great sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "i want the green door opened", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "um can you grab a green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "hey robot approach this key in front", "action": "goto", "obj_type": "key", "color": null, "loc": "front"}
-{"text": "um can you open that blue door to your right", "action": "open", "obj_type": "door", "color": "blue", "loc": "right"}
-{"text": "now navigate to the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "hey robot open up this violet gate", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "okay release that violet sphere", "action": "drop", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "put down the purple box", "action": "drop", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "now i want you to go to a gray door in front of you", "action": "goto", "obj_type": "door", "color": "grey", "loc": "front"}
-{"text": "hey robot travel to the grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "let go of this yellow ball", "action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "robot travel to the grey sphere", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "go and pick up red cube ahead of you", "action": "pickup", "obj_type": "box", "color": "red", "loc": "front"}
-{"text": "um move to a gray ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "lift this sphere behind", "action": "pickup", "obj_type": "ball", "color": null, "loc": "behind"}
-{"text": "hey robot put this box down", "action": "drop", "obj_type": "box", "color": null, "loc": null}
-{"text": "can you grab that purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "please drop red cube", "action": "drop", "obj_type": "box", "color": "red", "loc": null}
-{"text": "collect this grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "please pick up that blue kee", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "um i need the key pick it up", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "bring me a red box", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
-{"text": "robot i need a key pick it up", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "walk to that blue key to your right", "action": "goto", "obj_type": "key", "color": "blue", "loc": "right"}
-{"text": "um take the yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "okay can you open gate", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "okay unlock a grey door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "hey robot this ball go there", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
-{"text": "move to blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
-{"text": "pick up the grey ball behind you", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "behind"}
-{"text": "robot drop a ball", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
-{"text": "travel to this yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "hey robot lift red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "head to a grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "open the grey door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "open a yellow gate", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
-{"text": "um retrieve a gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "i want you to go to the green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "fetch that purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "hey robot head to this violet key ahead of you", "action": "goto", "obj_type": "key", "color": "purple", "loc": "front"}
-{"text": "okay i need this sphere pick it up", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "move to blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "um head to that red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "um drive to that purple crate", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "now grab the green cube", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
-{"text": "okay go and open that green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "um please pick up this crate on the right", "action": "pickup", "obj_type": "box", "color": null, "loc": "right"}
-{"text": "robot go and pick up this grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "now put key down", "action": "drop", "obj_type": "key", "color": null, "loc": null}
-{"text": "take the red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
-{"text": "fetch a red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "please pick up a grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot let go of a red ball", "action": "drop", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "okay release grey key", "action": "drop", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "hey robot retrieve this purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "um please pick up that blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "drive to the green crate", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
-{"text": "hey robot get the blue cube", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "bring me this grey crate", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "go over to this blue ball to your left", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "left"}
-{"text": "release yellow key", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "collect a red sphere", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "can you open the purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "hey robot move towards the yellow cube", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "um navigate to a purple sphere", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "go open that gray gate", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "pick up the yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "um go get this yellow box on your right", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "right"}
-{"text": "now go to a green crate in front", "action": "goto", "obj_type": "box", "color": "green", "loc": "front"}
-{"text": "please drop the purple cube", "action": "drop", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "get that violet sphere", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "navigate to a purple box", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "okay go over to the green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "okay can you open this green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
-{"text": "take that red crate to your right", "action": "pickup", "obj_type": "box", "color": "red", "loc": "right"}
-{"text": "hey robot please go to the green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "hey robot walk to a red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
-{"text": "okay navigate to the blue cube", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "now put down the key", "action": "drop", "obj_type": "key", "color": null, "loc": null}
-{"text": "open the door in front of you", "action": "open", "obj_type": "door", "color": null, "loc": "front"}
-{"text": "hey robot find a yellow cube behind", "action": "goto", "obj_type": "box", "color": "yellow", "loc": "behind"}
+{"text": "um please drop the red crate", "action": "drop", "obj_type": "box", "color": "red", "loc": null}
+{"text": "okay bring me the green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "hey robot collect yellow all", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "hey robot can you go to box", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "robot head to violet door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "pick this blue ball in front up", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": "front"}
+{"text": "um go to the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "i want you to go to a green key to your right", "action": "goto", "obj_type": "key", "color": "green", "loc": "right"}
+{"text": "okay drive to the exit", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "drop the purple ball", "action": "drop", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "okay take grey key on your right", "action": "pickup", "obj_type": "key", "color": "grey", "loc": "right"}
+{"text": "approach ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
 {"text": "please drop green key", "action": "drop", "obj_type": "key", "color": "green", "loc": null}
-{"text": "robot can you open that gray door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "move to that blue gate behind", "action": "goto", "obj_type": "door", "color": "blue", "loc": "behind"}
-{"text": "um find a blue sphere to your right", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "right"}
-{"text": "now move towards this gray ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "um approach the green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
-{"text": "robot move towards that yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "find that crate", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "put down the violet key", "action": "drop", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "um go get the yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "robot drop the ball", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
-{"text": "go get that gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "take the gray ball in front", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "front"}
-{"text": "okay release a grey key", "action": "drop", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot can you grab that bowl", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
-{"text": "go and pick up a blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
-{"text": "put down the green crate", "action": "drop", "obj_type": "box", "color": "green", "loc": null}
-{"text": "robot grab the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
-{"text": "okay reach the purple sphere", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "hey robot head to that gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "um head to this green box", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
-{"text": "retrieve the purple cube on your left", "action": "pickup", "obj_type": "box", "color": "purple", "loc": "left"}
-{"text": "hey robot get this purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
-{"text": "hey robot open the gate", "action": "open", "obj_type": "door", "color": null, "loc": null}
-{"text": "can you go to that yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
-{"text": "hey robot reach this red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "now drive to this violet door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "robot lift a yellow cube", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "hey robot go open this blue door behind", "action": "open", "obj_type": "door", "color": "blue", "loc": "behind"}
-{"text": "please pick up that key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
-{"text": "robot lift a purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
-{"text": "grab the yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
-{"text": "robot the red ball go there", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
-{"text": "um move towards that purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "find the green box", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
-{"text": "navigate to this gray kee", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot walk to that purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "um take the gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "go and open that door behind", "action": "open", "obj_type": "door", "color": null, "loc": "behind"}
-{"text": "now fetch this grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
-{"text": "robot approach this purple door in front", "action": "goto", "obj_type": "door", "color": "purple", "loc": "front"}
-{"text": "okay go open the red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
-{"text": "hey robot can you open a purple door on your right", "action": "open", "obj_type": "door", "color": "purple", "loc": "right"}
+{"text": "get that yellow box behind you", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "behind"}
+{"text": "okay approach this ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
+{"text": "okay get the blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "hey robot this purple box ahead of you go there", "action": "goto", "obj_type": "box", "color": "purple", "loc": "front"}
+{"text": "drive to this ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
+{"text": "um let go of a green box", "action": "drop", "obj_type": "box", "color": "green", "loc": null}
+{"text": "okay open up this purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "grab that red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "pick up a key on your right", "action": "pickup", "obj_type": "key", "color": null, "loc": "right"}
+{"text": "hey robot goal next to the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "bring me the blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "pick up the purple key on your left", "action": "pickup", "obj_type": "key", "color": "purple", "loc": "left"}
+{"text": "reach the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "okay grab that purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "pick up green cube", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "hey robot i want you to go to the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "okay open the violet door in front", "action": "open", "obj_type": "door", "color": "purple", "loc": "front"}
+{"text": "reach the blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "take the ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "hey robot go get that blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "please open the door", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "now please pick up grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "go over to the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "hey robot find the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot move towards green ball on the left", "action": "goto", "obj_type": "ball", "color": "green", "loc": "left"}
+{"text": "travel to the violet door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "retrieve a grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "walk to that key behind you", "action": "goto", "obj_type": "key", "color": null, "loc": "behind"}
+{"text": "find that yellow gate", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "please pick up a red crate", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
+{"text": "hey robot go to red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
+{"text": "now bring me the violet sphere on the right", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": "right"}
+{"text": "put the purple sphere down", "action": "drop", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "okay pick the yellow ball up", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "okay i need the green box pick it up", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "go open the yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
 {"text": "robot move towards this blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
-{"text": "robot can you go to the purple sphere", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "hey robot walk to that crate", "action": "goto", "obj_type": "box", "color": null, "loc": null}
-{"text": "okay go and pick up the purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
-{"text": "fetch this gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
-{"text": "hey robot fetch a yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
-{"text": "unlock the grey gate", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
-{"text": "go to the blue cube", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
-{"text": "travel to the red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
-{"text": "please go to the door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
-{"text": "i want you to go to a purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
-{"text": "hey robot reach the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
-{"text": "hey robot head towards this green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
-{"text": "take grey key behind", "action": "pickup", "obj_type": "key", "color": "grey", "loc": "behind"}
-{"text": "now please pick up the gray ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "hey robot walk to a gray ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
-{"text": "now lift that yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "drive to the blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "okay please open the grey door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "okay go and pick up the ball on the left", "action": "pickup", "obj_type": "ball", "color": null, "loc": "left"}
+{"text": "navigate to the red door to your left", "action": "goto", "obj_type": "door", "color": "red", "loc": "left"}
+{"text": "okay please go to door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "open up red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
+{"text": "hey robot please go to that door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "open red cube", "action": "open", "obj_type": "box", "color": "red", "loc": null}
+{"text": "okay pick that blue ball behind up", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": "behind"}
+{"text": "go open a yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "travel to a grey crate", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "okay go over to the green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
+{"text": "collect this yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "retrieve yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "okay walk to the blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "please go to the green box to your left", "action": "goto", "obj_type": "box", "color": "green", "loc": "left"}
+{"text": "approach a yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "get yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "um find the cube", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "now go next to green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "um approach this yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "hey robot go next to gate", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "go and open this gray crate", "action": "open", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "robot lift the yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "go get ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "now find the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "can you go to this blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "um green box go there", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "approach blue key on the left", "action": "goto", "obj_type": "key", "color": "blue", "loc": "left"}
+{"text": "can you go to the green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "hey robot i need this gray key pick it up", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "robot go to purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "now open up a door on your right", "action": "open", "obj_type": "door", "color": null, "loc": "right"}
+{"text": "find violet box", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "robot go and pick up this yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "hey robot put down that blue key", "action": "drop", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "okay please pick up gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "head towards the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "now go to that grey door in front of you", "action": "goto", "obj_type": "door", "color": "grey", "loc": "front"}
+{"text": "hey robot fetch that purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "hey robot go over to the grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "walk to the gray cube", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "robot fetch a red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "pick this green box up", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "robot get the grey cube", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "robot go and open this green door ahead of you", "action": "open", "obj_type": "door", "color": "green", "loc": "front"}
+{"text": "robot can you open the green door on your right", "action": "open", "obj_type": "door", "color": "green", "loc": "right"}
+{"text": "now go get that ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "bring me yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "hey robot i need purple crate pick it up", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "robot grab purple box on your left", "action": "pickup", "obj_type": "box", "color": "purple", "loc": "left"}
+{"text": "hey robot walk to blue gate to your right", "action": "goto", "obj_type": "door", "color": "blue", "loc": "right"}
+{"text": "okay navigate to that red sphere in front of you", "action": "goto", "obj_type": "ball", "color": "red", "loc": "front"}
+{"text": "fetch the violet box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "hey robot go to green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "can you open this purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "now go over to blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "now please open this door behind", "action": "open", "obj_type": "door", "color": null, "loc": "behind"}
+{"text": "open up a grey crate", "action": "open", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "find red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "now open up the yellow door on your left", "action": "open", "obj_type": "door", "color": "yellow", "loc": "left"}
+{"text": "hey robot can you grab a gray ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "okay drive to that gray cube", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "robot go to the red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
+{"text": "go and pick up the yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "um go next to this yellow cube on the right", "action": "goto", "obj_type": "box", "color": "yellow", "loc": "right"}
+{"text": "reach this yellow gate", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "hey robot unlock the green crate", "action": "open", "obj_type": "box", "color": "green", "loc": null}
+{"text": "um grab a blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "go get this grey ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "can you go to a blue cube", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "now take that violet key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "hey robot open up this blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "robot can you open yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "bring me yellow box to your left", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "left"}
+{"text": "robot travel to this purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "go over to purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "i want you to go to this key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "hey robot i want you to go to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "go to the violet key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "okay can you go to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "navigate to this yellow crate", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "now retrieve a purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "i want a box opened", "action": "open", "obj_type": "box", "color": null, "loc": null}
+{"text": "pick key in front up", "action": "pickup", "obj_type": "key", "color": null, "loc": "front"}
+{"text": "now walk to the gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "pick a purple ball up", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "find the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot go to the blue sphere", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "now please pick up this violet box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "reach box", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "collect a yellow ball behind you", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": "behind"}
+{"text": "please pick up the yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "go get a red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "go and open blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "okay head to the yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "now retrieve that violet crate", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "walk to purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "go and pick up the grey ball to your left", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "left"}
+{"text": "um bring me this ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "robot i need this red box pick it up", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
+{"text": "um open up a purple door to your left", "action": "open", "obj_type": "door", "color": "purple", "loc": "left"}
+{"text": "okay lift the gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "please go to the red key to your left", "action": "goto", "obj_type": "key", "color": "red", "loc": "left"}
+{"text": "um take the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "now can you go to green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "hey robot pick the red sphere up", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "fetch a purple key in front of you", "action": "pickup", "obj_type": "key", "color": "purple", "loc": "front"}
+{"text": "okay grab this yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "robot move towards that yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "robot head towards a yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "hey robot go get that crate", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "please pick up this green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "now the yellow sphere go there", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "hey robot get that blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "okay fetch that red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "open up a purple cube to your right", "action": "open", "obj_type": "box", "color": "purple", "loc": "right"}
+{"text": "collect this green crate", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "i want you to go to the door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "robot reach a grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "reach this green door in front", "action": "goto", "obj_type": "door", "color": "green", "loc": "front"}
+{"text": "fetch the gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "um move to yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "pick up this yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "open a violet box", "action": "open", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "okay release it", "action": "drop", "obj_type": null, "color": null, "loc": null}
+{"text": "hey robot pick up the grey ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "head towards the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "open up a green box in front of you", "action": "open", "obj_type": "box", "color": "green", "loc": "front"}
+{"text": "okay take the violet sphere", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "okay please go to a purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "robot head towards this purple gate to your left", "action": "goto", "obj_type": "door", "color": "purple", "loc": "left"}
+{"text": "approach that blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "okay can you grab the box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "approach that purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "walk to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot bring me that green cube", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "okay please open a green box", "action": "open", "obj_type": "box", "color": "green", "loc": null}
+{"text": "now open the red gate behind you", "action": "open", "obj_type": "door", "color": "red", "loc": "behind"}
+{"text": "robot navigate to the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "now go open that green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
+{"text": "collect red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "now go get red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "let go of this green key", "action": "drop", "obj_type": "key", "color": "green", "loc": null}
+{"text": "um please open that door", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "hey robot i want you to go to the finish", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "okay please drop the green box", "action": "drop", "obj_type": "box", "color": "green", "loc": null}
+{"text": "go to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "go next to the finish", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "navigate to a yellow ball ahead of you", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": "front"}
+{"text": "hey robot please open box", "action": "open", "obj_type": "box", "color": null, "loc": null}
+{"text": "get the purple sphere", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "navigate to a blue box on the left", "action": "goto", "obj_type": "box", "color": "blue", "loc": "left"}
+{"text": "um head to this green box", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "robot retrieve yellow key behind", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": "behind"}
+{"text": "now drop it", "action": "drop", "obj_type": null, "color": null, "loc": null}
+{"text": "collect that green key behind you", "action": "pickup", "obj_type": "key", "color": "green", "loc": "behind"}
+{"text": "hey robot i want you to go to the grey door in front", "action": "goto", "obj_type": "door", "color": "grey", "loc": "front"}
+{"text": "okay lift this green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "find that blue ball in front", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "front"}
+{"text": "move to this green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "okay drop that", "action": "drop", "obj_type": null, "color": null, "loc": null}
+{"text": "now get this green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "pick up a red box", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
+{"text": "okay navigate to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "pick up this red sphere", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "um go to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "take yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "um approach a ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
+{"text": "pick up that ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "um fetch this green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "take this yellow cube", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "drive to that blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "put down the blue box", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "robot drop the box", "action": "drop", "obj_type": "box", "color": null, "loc": null}
+{"text": "okay reach the blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "go to a red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "pick up that purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "now the red crate go there", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
+{"text": "hey robot fetch that blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "um go and pick up that blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "lift this grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "open up this blue gate", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "um take gray key in front", "action": "pickup", "obj_type": "key", "color": "grey", "loc": "front"}
+{"text": "okay go to that green box", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "approach purple fox", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "hey robot can you go to a blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "hey robot can you go to the green box", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "hey robot walk to gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "retrieve a red ball behind", "action": "pickup", "obj_type": "ball", "color": "red", "loc": "behind"}
+{"text": "hey robot i need the yellow key on your left pick it up", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": "left"}
+{"text": "robot go to the yellow gate on your left", "action": "goto", "obj_type": "door", "color": "yellow", "loc": "left"}
+{"text": "can you go to the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "um please go to this purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "go and pick up this blue ball on your right", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": "right"}
+{"text": "i want you to go to a grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "i want you to go to a gray fox", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "go and pick up the ball on your right", "action": "pickup", "obj_type": "ball", "color": null, "loc": "right"}
+{"text": "um collect the green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "put the green key down", "action": "drop", "obj_type": "key", "color": "green", "loc": null}
+{"text": "collect this grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "okay go and pick up that yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "now can you grab the sphere behind", "action": "pickup", "obj_type": "ball", "color": null, "loc": "behind"}
+{"text": "this blue box go there", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "fetch red cube", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
+{"text": "hey robot retrieve this violet ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "release a green key", "action": "drop", "obj_type": "key", "color": "green", "loc": null}
+{"text": "now pick up this ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "please open the yellow crate", "action": "open", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "robot navigate to a red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "robot walk to the gray gate", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "open yellow gate", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "now go to red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "unlock that grey dore", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "go and pick up this yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "robot go over to the red sphere", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "hey robot get that gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "um reach the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "hey robot take this yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "go over to that red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
+{"text": "okay please pick up the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "now pick the blue box up", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "okay head towards the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "um go next to grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "now bring me red ball behind you", "action": "pickup", "obj_type": "ball", "color": "red", "loc": "behind"}
+{"text": "hey robot bring me the yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "hey robot grab red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "head to this red door to your left", "action": "goto", "obj_type": "door", "color": "red", "loc": "left"}
+{"text": "robot navigate to that red ball ahead of you", "action": "goto", "obj_type": "ball", "color": "red", "loc": "front"}
+{"text": "okay i want purple box opened", "action": "open", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "i want you to go to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "um go and pick up this red sphere", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "robot lift this blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "hey robot can you open the purple box", "action": "open", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "find the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "hey robot please pick up red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "now go and open the yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "grab that grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "navigate to that sphere", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
+{"text": "i need this blue key pick it up", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "robot grab the blue sphere", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "now move towards the green crate", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "retrieve purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "now release the red box", "action": "drop", "obj_type": "box", "color": "red", "loc": null}
+{"text": "pick up a box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "release that blue ball", "action": "drop", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "okay find the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot i want you to go to the red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "now walk to that yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "okay grab the purple sphere", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "that box goal there", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "open this blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "robot go over to the blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "hey robot collect blue cube", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "bring me that purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "okay get yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "robot can you go to a yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "robot collect purple crate", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "now please go to the purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "grab the yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "now pick this yellow key up", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "um head to yellow sphere on the right", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": "right"}
+{"text": "i want you to go to the gray ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "um i want you to go to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "go to the blue box", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "head to a grey door on the left", "action": "goto", "obj_type": "door", "color": "grey", "loc": "left"}
+{"text": "please drop the green box", "action": "drop", "obj_type": "box", "color": "green", "loc": null}
+{"text": "put green ball down", "action": "drop", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "okay reach the yellow sphere ahead of you", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": "front"}
+{"text": "okay collect that gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "robot approach violet ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "robot please pick up the gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "a yellow box go there", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "move to the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "hey robot move to the violet box", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "hey robot can you grab the yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "hey robot go and pick up this purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "reach that green bowl", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "okay head towards this blue ball behind", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "behind"}
+{"text": "um find a violet key ahead of you", "action": "goto", "obj_type": "key", "color": "purple", "loc": "front"}
+{"text": "okay go open that grey cube", "action": "open", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "hey robot can you grab a green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "head to that grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "now go and pick up the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "um unlock this gray door", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "hey robot can you grab that blue crate behind", "action": "pickup", "obj_type": "box", "color": "blue", "loc": "behind"}
+{"text": "go next to the purple box to your right", "action": "goto", "obj_type": "box", "color": "purple", "loc": "right"}
+{"text": "i need a ball pick it up", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "goal get the blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "move towards a key behind", "action": "goto", "obj_type": "key", "color": null, "loc": "behind"}
+{"text": "um pick blue key up", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "take a yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "um navigate to a green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "hey robot pick up that blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "a red key go there", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
+{"text": "hey robot bring me grey cube", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "head to the yellow crate", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "bring me that gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "walk to the violet door to your right", "action": "goto", "obj_type": "door", "color": "purple", "loc": "right"}
+{"text": "hey robot drive to that green sphere", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "fetch the grey key on your left", "action": "pickup", "obj_type": "key", "color": "grey", "loc": "left"}
+{"text": "pick up the purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "bring me that green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "now grab this violet key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "please open this purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "um navigate to violet ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "robot go next to a door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "um go and open that red box", "action": "open", "obj_type": "box", "color": "red", "loc": null}
+{"text": "um pick up this green key in front of you", "action": "pickup", "obj_type": "key", "color": "green", "loc": "front"}
+{"text": "travel to red door behind", "action": "goto", "obj_type": "door", "color": "red", "loc": "behind"}
+{"text": "now pick this sphere on the left up", "action": "pickup", "obj_type": "ball", "color": null, "loc": "left"}
+{"text": "put down the violet key", "action": "drop", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "hey robot fetch the yellow box on your left", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "left"}
+{"text": "fetch the green ball on the right", "action": "pickup", "obj_type": "ball", "color": "green", "loc": "right"}
+{"text": "okay the key go there", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "um put this yellow key down", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "okay reach a green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
+{"text": "go open the door", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "now head towards this green door", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
+{"text": "drive to that green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "um collect the yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "move to blue blocks", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "hey robot open the purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "okay a grey gate ahead of you go there", "action": "goto", "obj_type": "door", "color": "grey", "loc": "front"}
+{"text": "pick the key up", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
+{"text": "robot find purple door in front of you", "action": "goto", "obj_type": "door", "color": "purple", "loc": "front"}
+{"text": "move to the green crate", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "travel to the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "move to the gray crate", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "find yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "now go open green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
+{"text": "okay go and pick up the crate", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "pick up the green key to your right", "action": "pickup", "obj_type": "key", "color": "green", "loc": "right"}
+{"text": "okay lift this red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "open that yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "please go to a grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "bring me that yellow crate on your left", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "left"}
+{"text": "robot can you grab the grey ball behind you", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "behind"}
+{"text": "go next to that box", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "now go get yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "now please go to the green square", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "move to blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "robot fetch this gray crate", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "um navigate to the finish", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "put down this key", "action": "drop", "obj_type": "key", "color": null, "loc": null}
+{"text": "bring me this green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "please pick up the green ball on your left", "action": "pickup", "obj_type": "ball", "color": "green", "loc": "left"}
+{"text": "now head towards red gate", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "navigate to a grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "hey robot go and open yellow box", "action": "open", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "i want you to go to yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "pick this blue key up", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "now reach a yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "go next to red key behind", "action": "goto", "obj_type": "key", "color": "red", "loc": "behind"}
+{"text": "okay go over to this blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "navigate to the purple box", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "okay put that blue ball down", "action": "drop", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "now go get the great sphere on your left", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "left"}
+{"text": "okay pick up that red box", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
+{"text": "collect that gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "now please pick up blue box behind you", "action": "pickup", "obj_type": "box", "color": "blue", "loc": "behind"}
+{"text": "open up the green gate", "action": "open", "obj_type": "door", "color": "green", "loc": null}
+{"text": "okay pick up purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "okay go over to a violet box", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "open that red box", "action": "open", "obj_type": "box", "color": "red", "loc": null}
+{"text": "i need a grey key pick it up", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "hey robot walk to the violet door behind you", "action": "goto", "obj_type": "door", "color": "purple", "loc": "behind"}
+{"text": "um please go to that green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
+{"text": "hey robot retrieve this blue sphere", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "now take a gray crate", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "can you grab the grey ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "robot go and pick up green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "robot retrieve the blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "hey robot walk to this yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "move to a kee behind you", "action": "goto", "obj_type": "key", "color": null, "loc": "behind"}
+{"text": "now approach the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "go to the yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "robot i need this green ball pick it up", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "i want the red door opened", "action": "open", "obj_type": "door", "color": "red", "loc": null}
+{"text": "pick up the yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "go get this red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "pick that gray ball to your right up", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": "right"}
+{"text": "hey robot go open this blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "um retrieve blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "hey robot put down that red key", "action": "drop", "obj_type": "key", "color": "red", "loc": null}
+{"text": "hey robot i need that grey box on the right pick it up", "action": "pickup", "obj_type": "box", "color": "grey", "loc": "right"}
+{"text": "open the yellow gate on your left", "action": "open", "obj_type": "door", "color": "yellow", "loc": "left"}
+{"text": "hey robot go and pick up this key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
+{"text": "now retrieve a yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "can you go to this grey door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "um pick up the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "put the yellow key down", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "hey robot drive to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot can you open the purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "okay put down the yellow ball", "action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "um travel to the red ball behind you", "action": "goto", "obj_type": "ball", "color": "red", "loc": "behind"}
+{"text": "robot grab the blue key behind you", "action": "pickup", "obj_type": "key", "color": "blue", "loc": "behind"}
+{"text": "go to that green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "go get a green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "okay travel to that blue ball on the right", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "right"}
+{"text": "okay lift that red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "move towards the finish", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "go next to key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "okay i want you to go to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "robot please pick up this gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "the yellow key go there", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "um go to that yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "um the cube go there", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "hey robot can you grab that key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
+{"text": "um go get the blue key to your right", "action": "pickup", "obj_type": "key", "color": "blue", "loc": "right"}
+{"text": "hey robot head to the key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "hey robot go next to a violet key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "drop this yellow sphere", "action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "um open the gray gate", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "um reach grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "okay put down this gray crate", "action": "drop", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "um get a blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "open a blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "travel to the cube", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "release this blue ball", "action": "drop", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "robot open blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "um lift that gray sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "put down grey box", "action": "drop", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "okay please pick up that grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "go and pick up a purple crate", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "robot walk to the green square", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "now i want you to go to the red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
+{"text": "lift that box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "now put this gray cube down", "action": "drop", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "okay release that violet sphere", "action": "drop", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "go to this key on the left", "action": "goto", "obj_type": "key", "color": null, "loc": "left"}
+{"text": "goal and pick up that yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "approach that red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
+{"text": "robot unlock that crate", "action": "open", "obj_type": "box", "color": null, "loc": null}
+{"text": "drive to the green square", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "head to this blue gate", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "go to a blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "robot retrieve the purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "i need the yellow key pick it up", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "head towards the yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "um i want the purple box opened", "action": "open", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "put the blue box down", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "um can you go to green ball ahead of you", "action": "goto", "obj_type": "ball", "color": "green", "loc": "front"}
+{"text": "now travel to the green square", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "okay go and pick up the green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "pick this red ball up", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "let go of that green ball", "action": "drop", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "go and open the box", "action": "open", "obj_type": "box", "color": null, "loc": null}
+{"text": "can you go to this yellow gate", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "okay fetch the ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "pick up the grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "hey robot please pick up that key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
+{"text": "now retrieve the green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "hey robot reach that ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
+{"text": "robot i need this yellow key behind pick it up", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": "behind"}
+{"text": "now travel to the purple key to your left", "action": "goto", "obj_type": "key", "color": "purple", "loc": "left"}
+{"text": "um move towards the violet box to your right", "action": "goto", "obj_type": "box", "color": "purple", "loc": "right"}
+{"text": "um can you go to the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "go next to the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "find gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "hey robot retrieve red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "i need this red cube pick it up", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
+{"text": "reach blue gate", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "okay can you open the yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "um let go of that red ball", "action": "drop", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "find the grey gate", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "now i want you to go to the green sphere", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "i want you to go to a blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "go to a red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "hey robot go next to the door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "robot move towards this green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "pick a blue key up", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "go to red ball on the left", "action": "goto", "obj_type": "ball", "color": "red", "loc": "left"}
+{"text": "okay go to the blue ball on the right", "action": "goto", "obj_type": "ball", "color": "blue", "loc": "right"}
+{"text": "bring me the grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "please drop the blue ball", "action": "drop", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "i need this yellow fox pick it up", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "okay retrieve this purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "please open the red door behind you", "action": "open", "obj_type": "door", "color": "red", "loc": "behind"}
+{"text": "now fetch a green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "hey robot go over to a box to your left", "action": "goto", "obj_type": "box", "color": null, "loc": "left"}
+{"text": "hey robot walk to the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "hey robot approach this ball ahead of you", "action": "goto", "obj_type": "ball", "color": null, "loc": "front"}
+{"text": "okay get this blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "okay i want you to go to purple key on the left", "action": "goto", "obj_type": "key", "color": "purple", "loc": "left"}
+{"text": "um bring me purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "i want you to go to that yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "now pick up that blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "okay retrieve this blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "lift this blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "um take this key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
+{"text": "grab a red cube behind", "action": "pickup", "obj_type": "box", "color": "red", "loc": "behind"}
+{"text": "get yellow crate", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "hey robot travel to the blue ball", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "open up this red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
+{"text": "drive to that cube", "action": "goto", "obj_type": "box", "color": null, "loc": null}
+{"text": "now find yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "can you open a yellow gate", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "pick up red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "okay you can drop it now", "action": "drop", "obj_type": null, "color": null, "loc": null}
+{"text": "um go get this yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "okay retrieve the gray crate", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "robot fetch the grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "um collect box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "okay please drop that yellow ball", "action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "robot please pick up this green sphere behind", "action": "pickup", "obj_type": "ball", "color": "green", "loc": "behind"}
+{"text": "robot i need yellow ball pick it up", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "hey robot drop it", "action": "drop", "obj_type": null, "color": null, "loc": null}
+{"text": "hey robot head to the exit", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "okay put it down", "action": "drop", "obj_type": null, "color": null, "loc": null}
+{"text": "grab gray ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "um walk to this grey key on your left", "action": "goto", "obj_type": "key", "color": "grey", "loc": "left"}
+{"text": "okay release the violet crate", "action": "drop", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "hey robot open this yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "hey robot i need this purple key behind pick it up", "action": "pickup", "obj_type": "key", "color": "purple", "loc": "behind"}
+{"text": "now grab a yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "go over to a key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "open door", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "now reach this red door ahead of you", "action": "goto", "obj_type": "door", "color": "red", "loc": "front"}
+{"text": "robot collect the ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "pick the ball up", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "collect the violet key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "hey robot pick a yellow crate up", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "go open green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
+{"text": "hey robot go to the green square", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot i want you to go to a red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
+{"text": "put the blue key down", "action": "drop", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "i want gray gate opened", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "go and pick up that purple key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "hey robot release that gray ball", "action": "drop", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "now bring me the yellow sphere", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "um go open blue box on your left", "action": "open", "obj_type": "box", "color": "blue", "loc": "left"}
+{"text": "um go next to yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "okay go to a green box in front", "action": "goto", "obj_type": "box", "color": "green", "loc": "front"}
+{"text": "go and pick up that ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "go and pick up a purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "hey robot let go of key", "action": "drop", "obj_type": "key", "color": null, "loc": null}
+{"text": "take this yellow cube in front", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "front"}
+{"text": "robot fetch a purple crate", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "robot retrieve a green cube on your left", "action": "pickup", "obj_type": "box", "color": "green", "loc": "left"}
+{"text": "um release this yellow sphere", "action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "now can you open that purple crate to your right", "action": "open", "obj_type": "box", "color": "purple", "loc": "right"}
+{"text": "now please go to the yellow door", "action": "goto", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "travel to a green door behind you", "action": "goto", "obj_type": "door", "color": "green", "loc": "behind"}
+{"text": "now go to the exit", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot can you grab cube", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "hey robot get a key on the right", "action": "pickup", "obj_type": "key", "color": null, "loc": "right"}
+{"text": "can you grab the yellow box", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "robot go to the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "um drive to that blue box in front of you", "action": "goto", "obj_type": "box", "color": "blue", "loc": "front"}
+{"text": "hey robot reach a red sphere", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "hey robot can you open the red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
+{"text": "hey robot walk to this gray box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "um please pick up grey key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "now grab this ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "um please pick up a blue key", "action": "pickup", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "release a gray key", "action": "drop", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "now go next to the door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "pick up the grey sphere", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "head to the gate", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "go open a gate", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "hey robot open that grey gate", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "please pick up the box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "hey robot approach the door", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "hey robot i want you to go to a green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "robot head towards that red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "um open up the yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "um head towards this purple door", "action": "goto", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "now that yellow key go there", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "go to a red box", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
+{"text": "robot lift yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "pick up the blue box behind you", "action": "pickup", "obj_type": "box", "color": "blue", "loc": "behind"}
+{"text": "drive to grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "hey robot get this yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "now pick up purple box", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "find that green door in front of you", "action": "goto", "obj_type": "door", "color": "green", "loc": "front"}
+{"text": "robot go and open gray gate", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "um take the yellow box behind you", "action": "pickup", "obj_type": "box", "color": "yellow", "loc": "behind"}
+{"text": "hey robot head to that gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "robot can you go to that yellow key on your right", "action": "goto", "obj_type": "key", "color": "yellow", "loc": "right"}
+{"text": "drop the blue crate", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "robot go open the purple gate", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "hey robot grab a purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "head towards the purple ball on your left", "action": "goto", "obj_type": "ball", "color": "purple", "loc": "left"}
+{"text": "okay go to grey ball", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "hey robot put down the red sphere", "action": "drop", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "hey robot can you open the blue door", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "okay go and pick up gray crate", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "now go and pick up a green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "take that box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "fetch the grey ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "robot go over to the purple cube", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "now approach the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "now pick up a gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "okay reach the green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "robot find blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "drive to this blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "robot fetch that green key to your left", "action": "pickup", "obj_type": "key", "color": "green", "loc": "left"}
+{"text": "now please go to the purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "um i want the red door opened", "action": "open", "obj_type": "door", "color": "red", "loc": null}
+{"text": "collect a blue sphere", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "can you grab yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "i need that purple key pick it up", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "please pick up the red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "okay reach a green cube on the left", "action": "goto", "obj_type": "box", "color": "green", "loc": "left"}
+{"text": "door go there", "action": "goto", "obj_type": "door", "color": null, "loc": null}
+{"text": "hey robot retrieve the grey ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "um walk to a purple door on your left", "action": "goto", "obj_type": "door", "color": "purple", "loc": "left"}
+{"text": "can you go to the red gate on your left", "action": "goto", "obj_type": "door", "color": "red", "loc": "left"}
+{"text": "head to a yellow box on the right", "action": "goto", "obj_type": "box", "color": "yellow", "loc": "right"}
+{"text": "now drop gray ball", "action": "drop", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "hey robot move towards that yellow box", "action": "goto", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "collect green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "robot walk to a purple ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "find a grey door", "action": "goto", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "bring me the yellow ball", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "travel to that yellow ball", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "okay collect this yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "okay collect the yellow key", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "um i need that green ball pick it up", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "lift gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "pick that green key up", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "find the yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "robot open up door", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "hey robot please pick up that green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "robot move towards that green gate", "action": "goto", "obj_type": "door", "color": "green", "loc": null}
+{"text": "find red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
+{"text": "okay reach a red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "now approach the finish line", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "okay please open the door in front of you", "action": "open", "obj_type": "door", "color": null, "loc": "front"}
+{"text": "robot can you go to a gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "please drop the yellow key", "action": "drop", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "approach this purple key", "action": "goto", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "can you open this red box", "action": "open", "obj_type": "box", "color": "red", "loc": null}
+{"text": "okay walk to this key", "action": "goto", "obj_type": "key", "color": null, "loc": null}
+{"text": "open the blue gate", "action": "open", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "open the green cube", "action": "open", "obj_type": "box", "color": "green", "loc": null}
+{"text": "now go get the yellow key to your left", "action": "pickup", "obj_type": "key", "color": "yellow", "loc": "left"}
+{"text": "move to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "bring me this red box", "action": "pickup", "obj_type": "box", "color": "red", "loc": null}
+{"text": "hey robot i want that green gate opened", "action": "open", "obj_type": "door", "color": "green", "loc": null}
+{"text": "hey robot bring me key", "action": "pickup", "obj_type": "key", "color": null, "loc": null}
+{"text": "approach that blue key", "action": "goto", "obj_type": "key", "color": "blue", "loc": null}
+{"text": "head towards the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot go next to the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot can you grab the grey box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "now pick up this ball ahead of you", "action": "pickup", "obj_type": "ball", "color": null, "loc": "front"}
+{"text": "lift green box on the left", "action": "pickup", "obj_type": "box", "color": "green", "loc": "left"}
+{"text": "move towards this red crate", "action": "goto", "obj_type": "box", "color": "red", "loc": null}
+{"text": "hey robot open the grey gate", "action": "open", "obj_type": "door", "color": "grey", "loc": null}
+{"text": "retrieve that green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "hey robot move to this yellow key", "action": "goto", "obj_type": "key", "color": "yellow", "loc": null}
+{"text": "robot pick up that green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "um navigate to this red key", "action": "goto", "obj_type": "key", "color": "red", "loc": null}
+{"text": "hey robot head towards the gray sphere ahead of you", "action": "goto", "obj_type": "ball", "color": "grey", "loc": "front"}
+{"text": "robot open a door", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "hey robot collect this ball on your left", "action": "pickup", "obj_type": "ball", "color": null, "loc": "left"}
+{"text": "hey robot move towards the goal", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "um unlock the red door in front of you", "action": "open", "obj_type": "door", "color": "red", "loc": "front"}
+{"text": "robot go get the blue box on the left", "action": "pickup", "obj_type": "box", "color": "blue", "loc": "left"}
+{"text": "robot retrieve the gray ball", "action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "okay green door to your left go there", "action": "goto", "obj_type": "door", "color": "green", "loc": "left"}
+{"text": "approach the green square", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "robot can you go to the sphere", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
+{"text": "robot go next to this green key on the left", "action": "goto", "obj_type": "key", "color": "green", "loc": "left"}
+{"text": "fetch the ball", "action": "pickup", "obj_type": "ball", "color": null, "loc": null}
+{"text": "now go next to a violet cube", "action": "goto", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "okay pick up that violet key", "action": "pickup", "obj_type": "key", "color": "purple", "loc": null}
+{"text": "pick up this ball behind you", "action": "pickup", "obj_type": "ball", "color": null, "loc": "behind"}
+{"text": "retrieve green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "robot pick up that red key", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "please pick up a blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "travel to the gray sphere", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "i need the red key to your left pick it up", "action": "pickup", "obj_type": "key", "color": "red", "loc": "left"}
+{"text": "please go to green ball", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "okay release yellow box", "action": "drop", "obj_type": "box", "color": "yellow", "loc": null}
+{"text": "go over to the purple door on the left", "action": "goto", "obj_type": "door", "color": "purple", "loc": "left"}
+{"text": "hey robot blue ball go there", "action": "goto", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "um can you go to red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "now can you grab that green key", "action": "pickup", "obj_type": "key", "color": "green", "loc": null}
+{"text": "um approach this red ball", "action": "goto", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "okay i need that red key pick it up", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "i want this yellow door opened", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "open that grey cube", "action": "open", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "fetch this purple cube", "action": "pickup", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "bring me that green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "um let go of a ball", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
+{"text": "um drive to yellow box on your left", "action": "goto", "obj_type": "box", "color": "yellow", "loc": "left"}
+{"text": "pick up the blue ball on your right", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": "right"}
+{"text": "okay go open that violet crate", "action": "open", "obj_type": "box", "color": "purple", "loc": null}
+{"text": "robot go to the green key", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "collect this gray box", "action": "pickup", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "collect the green box", "action": "pickup", "obj_type": "box", "color": "green", "loc": null}
+{"text": "take that blue ball", "action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}
+{"text": "now that grey box go there", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "okay pick up cube", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "um move towards that grey key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "um go to the door in front", "action": "goto", "obj_type": "door", "color": null, "loc": "front"}
+{"text": "robot head to the gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "robot release a blue crate", "action": "drop", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "green box go there", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "hey robot drive to a grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "okay go and open this green door", "action": "open", "obj_type": "door", "color": "green", "loc": null}
+{"text": "please pick up that purple ball", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "now please open this purple box to your right", "action": "open", "obj_type": "box", "color": "purple", "loc": "right"}
+{"text": "um drop the grey box", "action": "drop", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "robot get a key on the right", "action": "pickup", "obj_type": "key", "color": null, "loc": "right"}
+{"text": "go to the gray box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "please open purple door", "action": "open", "obj_type": "door", "color": "purple", "loc": null}
+{"text": "um open up a yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "open up the yellow door", "action": "open", "obj_type": "door", "color": "yellow", "loc": null}
+{"text": "robot pick the red key up", "action": "pickup", "obj_type": "key", "color": "red", "loc": null}
+{"text": "okay head to a violet ball", "action": "goto", "obj_type": "ball", "color": "purple", "loc": null}
+{"text": "collect this green ball", "action": "pickup", "obj_type": "ball", "color": "green", "loc": null}
+{"text": "hey robot let go of a green box", "action": "drop", "obj_type": "box", "color": "green", "loc": null}
+{"text": "hey robot find that gray key", "action": "goto", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "hey robot go and open the red door", "action": "open", "obj_type": "door", "color": "red", "loc": null}
+{"text": "um fetch this box", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "hey robot bring me this gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "okay move towards that yellow sphere", "action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}
+{"text": "okay go open the green box", "action": "open", "obj_type": "box", "color": "green", "loc": null}
+{"text": "hey robot a grey ball go there", "action": "goto", "obj_type": "ball", "color": "grey", "loc": null}
+{"text": "robot navigate to the blue crate", "action": "goto", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "hey robot please pick up blue box", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "now grab blue cube", "action": "pickup", "obj_type": "box", "color": "blue", "loc": null}
+{"text": "now head towards this red key behind you", "action": "goto", "obj_type": "key", "color": "red", "loc": "behind"}
+{"text": "drop the sphere", "action": "drop", "obj_type": "ball", "color": null, "loc": null}
+{"text": "robot unlock a door", "action": "open", "obj_type": "door", "color": null, "loc": null}
+{"text": "release this gray key", "action": "drop", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "robot go and pick up the purple sphere behind", "action": "pickup", "obj_type": "ball", "color": "purple", "loc": "behind"}
+{"text": "go to the finish", "action": "goto", "obj_type": "goal", "color": null, "loc": null}
+{"text": "head towards that grey box", "action": "goto", "obj_type": "box", "color": "grey", "loc": null}
+{"text": "you can drop it now", "action": "drop", "obj_type": null, "color": null, "loc": null}
+{"text": "go and open a green box", "action": "open", "obj_type": "box", "color": "green", "loc": null}
+{"text": "bring me the gray key", "action": "pickup", "obj_type": "key", "color": "grey", "loc": null}
+{"text": "collect the yellow sphere to your right", "action": "pickup", "obj_type": "ball", "color": "yellow", "loc": "right"}
+{"text": "hey robot please open that green cube to your right", "action": "open", "obj_type": "box", "color": "green", "loc": "right"}
+{"text": "um go get this red ball", "action": "pickup", "obj_type": "ball", "color": "red", "loc": null}
+{"text": "robot go to this red door", "action": "goto", "obj_type": "door", "color": "red", "loc": null}
+{"text": "navigate to blue door", "action": "goto", "obj_type": "door", "color": "blue", "loc": null}
+{"text": "now please go to the ball", "action": "goto", "obj_type": "ball", "color": null, "loc": null}
+{"text": "pick the cube up", "action": "pickup", "obj_type": "box", "color": null, "loc": null}
+{"text": "hey robot that green cube go there", "action": "goto", "obj_type": "box", "color": "green", "loc": null}
+{"text": "robot this green key go there", "action": "goto", "obj_type": "key", "color": "green", "loc": null}
+{"text": "now that green ball go there", "action": "goto", "obj_type": "ball", "color": "green", "loc": null}

@@ -4,7 +4,8 @@ Every stage is timed and logged, so a failure can be traced to the step that
 caused it (speech, understanding, planning or execution).
 
 The robot keeps its state between commands (position, the object it holds),
-so several commands can be chained on the same map.
+so several commands can be chained on the same map. It can hold only one
+object, and a locked door opens only with a key of the same colour.
 """
 
 from __future__ import annotations
@@ -16,7 +17,8 @@ from typing import Callable
 from minigrid.core.constants import DIR_TO_VEC
 
 from voicebot.goal import Goal
-from voicebot.planner import ACTION_NAMES, DROP, LEFT, PICKUP, RIGHT, TOGGLE, PlanResult, plan
+from voicebot.planner import (ACTION_NAMES, DROP, FORWARD, LEFT, PICKUP, RIGHT, TOGGLE,
+                              locked_doors_in_way, plan)
 from voicebot.world import find_targets, robot_state, set_instruction
 
 
@@ -24,7 +26,7 @@ from voicebot.world import find_targets, robot_state, set_instruction
 class EpisodeLog:
     text: str
     goal: dict | None = None
-    status: str = ""  # success / not_understood / no_object / no_path / failed / nothing_to_do
+    status: str = ""  # success / not_understood / no_object / no_path / locked / failed / nothing_to_do
     failed_stage: str | None = None  # parse / plan / execute
     reply: str = ""
     actions: list[str] = field(default_factory=list)
@@ -35,11 +37,15 @@ class EpisodeLog:
 
 
 def _name(obj) -> str:
-    return f"{obj.color} {obj.type}"
+    return "goal" if obj.type == "goal" else f"{obj.color} {obj.type}"
 
 
 def _matches(obj, goal: Goal) -> bool:
     return obj is not None and obj.type == goal.obj_type and goal.color in (None, obj.color)
+
+
+def _holding(u) -> str:
+    return f" I am holding the {_name(u.carrying)}." if u.carrying is not None else ""
 
 
 class RobotAgent:
@@ -51,23 +57,10 @@ class RobotAgent:
     def understand(self, text: str) -> Goal:
         return self.parser.parse(text)
 
-    # -- stage 2: planning -----------------------------------------------------
-    def make_plan(self, env, goal: Goal, targets=None) -> PlanResult:
-        u = env.unwrapped
-        if targets is None:
-            targets = find_targets(env, goal)
-        result = plan(u.grid, robot_state(env), targets, self.algorithm)
-        if result.found:
-            if goal.action == "pickup":
-                result.actions.append(PICKUP)
-            elif goal.action == "open":
-                if not u.grid.get(*result.target).is_open:
-                    result.actions.append(TOGGLE)
-        return result
-
+    # -- helpers -----------------------------------------------------------------
     @staticmethod
     def _reachable_cells(grid, start, blocked=None) -> int:
-        """How many cells the robot can walk to (through doors), with one extra blocked cell."""
+        """How many cells the robot can walk to (through unlocked doors), with one extra blocked cell."""
         seen, stack = {start}, [start]
         while stack:
             x, y = stack.pop()
@@ -76,7 +69,7 @@ class RobotAgent:
                 if n in seen or n == blocked or not (0 <= n[0] < grid.width and 0 <= n[1] < grid.height):
                     continue
                 c = grid.get(*n)
-                if c is None or (c.type == "door" and not c.is_locked):
+                if c is None or c.type == "goal" or (c.type == "door" and not c.is_locked):
                     seen.add(n)
                     stack.append(n)
         return len(seen)
@@ -108,16 +101,14 @@ class RobotAgent:
                     return turns + [DROP]
                 fallback = fallback or turns + [DROP]
 
-        # No safe cell right here: look for the nearest one within a few steps.
         candidates = [(cx, cy) for cx in range(max(0, x - 6), min(u.grid.width, x + 7))
                       for cy in range(max(0, y - 6), min(u.grid.height, y + 7)) if safe((cx, cy))]
         if candidates:
-            result = plan(u.grid, (x, y, d), candidates, self.algorithm)
+            result = plan(u.grid, (x, y, d), candidates, self.algorithm, carrying=u.carrying)
             if result.found:
                 return result.actions + [DROP]
         return fallback
 
-    # -- execution -------------------------------------------------------------
     @staticmethod
     def _execute(env, actions, log: EpisodeLog, on_step):
         terminated, reward = False, 0.0
@@ -126,8 +117,10 @@ class RobotAgent:
             log.actions.append(ACTION_NAMES[a])
             if on_step:
                 on_step(env)
-            if terminated or truncated:
+            if truncated:
                 break
+            if terminated and env.unwrapped.grid.get(*env.unwrapped.agent_pos) is None:
+                break  # a BabyAI mission was completed (stepping on the goal does not stop us)
         log.steps = len(log.actions)
         return terminated, reward
 
@@ -178,26 +171,32 @@ class RobotAgent:
         targets = find_targets(env, goal)
         if not targets:
             log.status, log.failed_stage = "no_object", "plan"
-            log.reply = f"There is no {goal.describe()} here."
+            log.reply = "There is no goal here." if goal.obj_type == "goal" else f"There is no {goal.describe()} here."
             return log
 
-        if goal.action == "open":
+        t0 = time.perf_counter()
+        if goal.action == "open" and goal.obj_type == "door":
             closed = [p for p in targets if not u.grid.get(*p).is_open]
             if not closed:
                 # Already open (maybe the robot drove through it): just go to it.
-                t0 = time.perf_counter()
-                result = plan(u.grid, robot_state(env), targets, self.algorithm)
-                log.timings["plan"] = time.perf_counter() - t0
+                result = plan(u.grid, robot_state(env), targets, self.algorithm, carrying=u.carrying)
                 log.expanded = result.expanded
                 if result.found:
                     self._execute(env, result.actions, log, on_step)
                 log.status, log.env_success = "success", True
                 log.reply = f"The {goal.describe()} is already open."
                 return log
-            targets = closed
+            held = u.carrying
+            can_open = [p for p in closed if not u.grid.get(*p).is_locked
+                        or (held is not None and held.type == "key" and held.color == u.grid.get(*p).color)]
+            if not can_open:
+                door = u.grid.get(*closed[0])
+                log.status, log.failed_stage = "locked", "plan"
+                log.reply = f"The {door.color} door is locked. I need the {door.color} key." + _holding(u)
+                return log
+            targets = can_open
 
         prefix = ""
-        t0 = time.perf_counter()
         if goal.action == "pickup" and u.carrying is not None:
             # Hands are full: put the current object down first.
             held = u.carrying
@@ -210,32 +209,66 @@ class RobotAgent:
             prefix = f"I put down the {_name(held)}. "
             targets = find_targets(env, goal)
 
-        set_instruction(env, goal)
-        result = self.make_plan(env, goal, targets)
+        verified = set_instruction(env, goal)
+        start = robot_state(env)
+        result = plan(u.grid, start, targets, self.algorithm, carrying=u.carrying)
         log.timings["plan"] = time.perf_counter() - t0
         log.expanded = result.expanded
 
         if not result.found:
-            log.status, log.failed_stage = "no_path", "plan"
-            log.reply = prefix + f"I can see the {goal.describe()}, but I cannot reach it."
+            locks = locked_doors_in_way(u.grid, start, targets, u.carrying)
+            log.failed_stage = "plan"
+            if locks:
+                c = locks[0].color
+                log.status = "locked"
+                log.reply = (prefix + f"I cannot get to the {goal.describe()}: the {c} door is locked. "
+                             f"I need the {c} key." + _holding(u))
+            else:
+                log.status = "no_path"
+                log.reply = prefix + f"I can see the {goal.describe()}, but I cannot reach it."
             return log
+
+        target_obj = u.grid.get(*result.target)
+        if goal.action == "pickup":
+            result.actions.append(PICKUP)
+        elif goal.action == "open" and not getattr(target_obj, "is_open", False):
+            result.actions.append(TOGGLE)
+        elif goal.obj_type == "goal":
+            result.actions.append(FORWARD)  # step onto the green square
 
         t0 = time.perf_counter()
         before = len(log.actions)
         terminated, reward = self._execute(env, result.actions, log, on_step)
         log.timings["execute"] = time.perf_counter() - t0
 
-        if len(log.actions) == before and goal.action == "goto":
-            log.env_success = True  # already standing in front of it
-        else:
+        # Did it work? BabyAI levels have a built-in checker; otherwise look at the world.
+        tx, ty = result.target
+        if verified and not (goal.action == "goto" and len(log.actions) == before):
             log.env_success = bool(terminated and reward > 0)
+        elif goal.obj_type == "goal":
+            log.env_success = tuple(u.agent_pos) == (tx, ty)
+        elif goal.action == "goto":
+            log.env_success = tuple(u.front_pos) == (tx, ty)
+        elif goal.action == "pickup":
+            log.env_success = u.carrying is target_obj
+        elif goal.obj_type == "door":
+            log.env_success = u.grid.get(tx, ty).is_open
+        else:  # opened a box: it is replaced by what was inside
+            log.env_success = u.grid.get(tx, ty) is not target_obj
 
-        if log.env_success:
-            log.status = "success"
-            verb = {"goto": "I am at", "pickup": "I picked up", "open": "I opened"}[goal.action]
-            obj = u.grid.get(*result.target) if goal.action != "pickup" else u.carrying
-            log.reply = prefix + f"Done. {verb} the {_name(obj) if obj else goal.describe()}."
-        else:
+        if not log.env_success:
             log.status, log.failed_stage = "failed", "execute"
             log.reply = prefix + "I tried, but the task is not finished."
+            return log
+
+        log.status = "success"
+        if goal.obj_type == "goal":
+            log.reply = prefix + "Done. I reached the goal."
+        elif goal.action == "open" and goal.obj_type == "box":
+            inside = u.grid.get(tx, ty)
+            found = f"There was a {_name(inside)} inside!" if inside else "It was empty."
+            log.reply = prefix + f"I opened the {_name(target_obj)}. {found}"
+        else:
+            verb = {"goto": "I am at", "pickup": "I picked up", "open": "I opened"}[goal.action]
+            log.reply = prefix + f"Done. {verb} the {_name(target_obj)}."
         return log

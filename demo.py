@@ -1,41 +1,63 @@
 """Live demo: say (or type) commands, watch the robot do them, hear the replies.
 
-The map stays the same between commands, and the robot remembers where it is
-and what it holds, so commands can be chained ("pick up the red key",
-"go to the blue box", "put it down").
+Game mode (--game): bring the treasure ball to the goal, level by level.
+Locked doors need the key of the same colour, keys can hide in boxes, and the
+robot can carry only one thing, so the order of commands matters.
+
+Free play (default): any BabyAI map; the map stays the same between commands
+and the robot remembers where it is and what it holds.
 
 Examples:
-    python demo.py --voice --parser bert            # free play with the microphone
-    python demo.py --voice --parser bert --game     # quest mode: complete tasks to win
-    python demo.py                                  # typed commands, rule parser
+    python demo.py --voice --parser bert --game          # the game, by voice
+    python demo.py --parser bert --game --start 3        # typed, start at level 3
+    python demo.py --voice --parser bert                 # free play
     python demo.py --text "go to the red ball" --seed 3 --gif out.gif   # one command → GIF (Colab)
 
-Inside the demo:
-    Enter (empty line) = speak (with --voice)    map  = list objects
-    new  = new map (new quest in --game)         task = repeat the current task
-    hint = example command for the task          quit = exit
+Inside the demo (typed, or said out loud):
+    Enter = speak (with --voice)   hint  = what to do next     map  = objects, what I hold
+    next  = next level / new map   again = restart the level   quit = exit
+    level 3 = jump to a level (game mode)
 """
 
 from __future__ import annotations
 
 import argparse
 import json
-import random
+import re
 import time
 from pathlib import Path
 
 from voicebot.agent import RobotAgent
-from voicebot.game import Quest, generate_quest
+from voicebot.game import LevelGame
+from voicebot.levels import LEVELS, QuestEnv
 from voicebot.parsers import get_parser
 from voicebot.speech import Speaker
 from voicebot.world import DEFAULT_LEVEL, make_env, object_inventory
 
-GAME_LEVEL = "BabyAI-GoTo-v0"  # 3x3 rooms with doors: enough space for a quest
+META = {  # words that control the demo instead of the robot (typed or spoken)
+    "quit": {"quit", "exit", "q", "stop the game"},
+    "next": {"next", "next level", "new", "new map", "new level"},
+    "again": {"again", "restart", "restart the level", "try again", "reset"},
+    "hint": {"hint", "help", "give me a hint", "what should i do", "what now"},
+    "map": {"map", "where am i", "what do you see", "what do you have"},
+}
+
+
+def meta_command(text: str) -> str | None:
+    t = re.sub(r"[^\w\s]", "", text.lower()).strip()
+    for name, words in META.items():
+        if t in words:
+            return name
+    if re.fullmatch(r"(go to )?level \d", t):
+        return "level"
+    return None
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--level", default=None, help=f"default: {DEFAULT_LEVEL} ({GAME_LEVEL} with --game)")
+    ap.add_argument("--game", action="store_true", help="game mode: levels with keys, locks and a goal")
+    ap.add_argument("--start", type=int, default=1, help="first level in game mode (1-4)")
+    ap.add_argument("--level", default=DEFAULT_LEVEL, help="BabyAI level for free play")
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--parser", default="rules", choices=["rules", "bert", "llm", "qwen"])
     ap.add_argument("--local-model", default="qwen2.5:3b", help="Ollama model for --parser qwen")
@@ -44,17 +66,14 @@ def main():
     ap.add_argument("--whisper-model", default="base")
     ap.add_argument("--language", default="en", help="Whisper language: en / ru / kk / auto")
     ap.add_argument("--no-tts", action="store_true", help="print replies instead of speaking")
-    ap.add_argument("--game", action="store_true", help="quest mode: a sequence of tasks to complete")
-    ap.add_argument("--tasks", type=int, default=4, help="number of tasks in a quest")
     ap.add_argument("--text", help="run a single command and exit")
     ap.add_argument("--gif", help="save the episode as a GIF (works in Colab)")
     ap.add_argument("--no-window", action="store_true", help="do not open a live window")
     ap.add_argument("--log", default="logs/demo.jsonl")
     args = ap.parse_args()
 
-    level = args.level or (GAME_LEVEL if args.game else DEFAULT_LEVEL)
     live = not (args.no_window or args.gif)
-    env = make_env(level, render_mode="human" if live else "rgb_array")
+    render_mode = "human" if live else "rgb_array"
     agent = RobotAgent(get_parser(args.parser, local_model=args.local_model), args.planner)
     speaker = Speaker(enabled=not args.no_tts)
 
@@ -66,8 +85,10 @@ def main():
         stt = WhisperSTT(args.whisper_model, None if args.language == "auto" else args.language)
 
     Path(args.log).parent.mkdir(parents=True, exist_ok=True)
+    env = None
+    game: LevelGame | None = None
+    level_no = args.start
     seed = args.seed
-    quest: Quest | None = None
     frames = []
 
     def show(text: str):
@@ -76,24 +97,28 @@ def main():
         if live:
             env.render()
 
-    def new_map():
-        nonlocal seed, quest
-        env.reset(seed=seed)
-        env.unwrapped.max_steps = 10**9  # many commands on one map: never time out
-        rng = random.Random(seed)
-        seed = None if seed is None else seed + 1
-        print("\nObjects on the map:", ", ".join(object_inventory(env)))
+    def load(new_seed: bool = True):
+        """Load the current game level (or a new free-play map)."""
+        nonlocal env, game, seed
+        if new_seed and env is not None and seed is not None:
+            seed += 1
         if args.game:
-            quest = Quest(generate_quest(env, args.tasks, rng))
-            print("\n=== New quest ===")
-            for i, t in enumerate(quest.tasks, 1):
-                print(f"  {i}. {t.text()}")
-            show(quest.status_line())
-            speaker.say(f"New mission with {len(quest.tasks)} tasks. First: {quest.tasks[0].text()}.")
+            if env is not None and getattr(env, "level", None) != level_no:
+                env.close()
+                env = None
+            env = env or QuestEnv(level_no, render_mode=render_mode)
+            env.reset(seed=seed)
+            game = LevelGame(level_no, seed)
+            print(f"\n=== Level {level_no}: {LEVELS[level_no]} (par {game.par} commands) ===")
+            print("Objects:", ", ".join(object_inventory(env)))
+            show(game.status_line(env))
+            speaker.say(game.intro(env))
         else:
+            env = env or make_env(args.level, render_mode=render_mode)
+            env.reset(seed=seed)
+            env.unwrapped.max_steps = 10**9  # many commands on one map: never time out
+            print("\nObjects on the map:", ", ".join(object_inventory(env)))
             show("Say a command")
-            print("For example:", env.unwrapped.mission if False else "go to the "
-                  + object_inventory(env)[0])
 
     def on_step(e):
         if args.gif:
@@ -101,7 +126,7 @@ def main():
         elif live:
             time.sleep(0.08)  # slow down so people can follow the robot
 
-    new_map()
+    load(new_seed=False)
     if args.gif:
         frames.append(env.render())
 
@@ -111,28 +136,10 @@ def main():
             text = args.text
         else:
             keys = "Enter = speak, " if stt else ""
-            extra = "task, hint, " if args.game else ""
             try:
-                text = input(f"\nCommand ({keys}{extra}new, map, quit): ").strip()
+                text = input(f"\nCommand ({keys}hint, map, next, again, quit): ").strip()
             except (EOFError, KeyboardInterrupt):
                 break
-            cmd = text.lower()
-            if cmd in ("quit", "exit", "q"):
-                break
-            if cmd == "new":
-                new_map()
-                continue
-            if cmd == "map":
-                print("Objects:", ", ".join(object_inventory(env)))
-                held = env.unwrapped.carrying
-                print("Holding:", f"{held.color} {held.type}" if held else "nothing")
-                continue
-            if args.game and cmd == "task":
-                speaker.say(quest.status_line())
-                continue
-            if args.game and cmd == "hint":
-                speaker.say(quest.hint() if not quest.done else "The mission is complete. Type new.")
-                continue
             if not text and stt:
                 audio = record()
                 t0 = time.perf_counter()
@@ -142,28 +149,52 @@ def main():
             if not text:
                 continue
 
+            meta = meta_command(text)
+            if meta == "quit":
+                break
+            if meta == "next":
+                if args.game:
+                    level_no = level_no % max(LEVELS) + 1
+                load()
+                continue
+            if meta == "again":
+                load(new_seed=False)
+                continue
+            if meta == "level" and args.game:
+                n = int(re.search(r"\d", text).group())
+                if n in LEVELS:
+                    level_no = n
+                    load(new_seed=False)
+                else:
+                    speaker.say(f"There are only {max(LEVELS)} levels.")
+                continue
+            if meta == "hint":
+                speaker.say(game.hint(env) if args.game else "Try: go to the " + object_inventory(env)[0])
+                continue
+            if meta == "map":
+                held = env.unwrapped.carrying
+                print("Objects:", ", ".join(object_inventory(env)))
+                speaker.say(f"I am holding the {held.color} {held.type}." if held else "My hands are empty.")
+                continue
+
         log = agent.run(env, text, on_step=on_step)
         log.timings.update(timings)
         total = sum(v for k, v in log.timings.items() if k != "execute")
         print(f"  goal={log.goal}  status={log.status}  steps={log.steps}  think-time={total:.2f}s")
 
         reply = log.reply
-        if args.game and quest and not quest.done:
-            news = quest.update(env, log)
-            if news:
-                reply += " " + " ".join(news)
-            show(quest.status_line())
+        if args.game and not game.finished:
+            reply = " ".join([reply, *game.update(env, log)])
+            show(game.status_line(env))
         elif not args.game:
             show(f"Last command: {text}")
         speaker.say(reply)
 
         with open(args.log, "a") as f:
-            f.write(json.dumps({**log.__dict__, "level": level}) + "\n")
+            f.write(json.dumps({**log.__dict__, "game_level": level_no if args.game else args.level}) + "\n")
 
         if args.text:
             break
-        if args.game and quest and quest.done:
-            print("\nType 'new' for another quest, or 'quit'.")
 
     if args.gif and frames:
         import imageio.v2 as imageio

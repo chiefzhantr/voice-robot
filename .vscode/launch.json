@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Game: quest by voice (DistilBERT)",
+      "name": "Game by voice (DistilBERT)",
       "type": "debugpy",
       "request": "launch",
       "program": "demo.py",
@@ -14,11 +14,11 @@
         "bert",
         "--game",
         "--seed",
-        "7"
+        "1"
       ]
     },
     {
-      "name": "Game: quest, typed (backup)",
+      "name": "Game, typed (backup)",
       "type": "debugpy",
       "request": "launch",
       "program": "demo.py",
@@ -29,7 +29,7 @@
         "bert",
         "--game",
         "--seed",
-        "7"
+        "1"
       ]
     },
     {

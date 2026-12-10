@@ -55,6 +55,8 @@ OBJ_PATTERNS = {
             r"коробк\w*", r"ящик\w*", r"короб\w*", r"қорап\w*", r"жәшік\w*"],
     "key": [r"\bkeys?\b", r"ключ\w*", r"кілт\w*"],
     "door": [r"\bdoors?\b", r"\bgate\w*", r"двер\w*", r"есік\w*"],
+    "goal": [r"\bgoal\b", r"\bexit\b", r"\bfinish\w*", r"\bsquare\b", r"\btarget\b",
+             r"финиш\w*", r"выход\w*", r"цел[ьи]\b", r"мәре\w*", r"шығу\w*", r"мақсат\w*"],
 }
 
 LOC_PATTERNS = {
@@ -97,8 +99,12 @@ class RuleParser:
         # is treated as "go to".
         if action is None and obj is not None:
             action = "open" if obj == "door" and "open" in t else "goto"
-        if action == "drop" and obj == "door":
+        if action == "drop" and obj in ("door", "goal"):
             obj = None
+        if obj == "goal":  # "the green square" is the goal, not a green object
+            color, loc = None, None
+            if action == "pickup":  # "get to the exit"
+                action = "goto"
         # "get to the door" / "get the door": you cannot pick up a door, so go to it.
         if action == "pickup" and obj == "door":
             action = "goto"

@@ -1,39 +1,32 @@
+{"text": "place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "leave a green key here", "gold": {"action": "drop", "obj_type": "key", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "green", "loc": null}}
+{"text": "um place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "hey robot place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "um stand in front of crate", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": "front"}}
+{"text": "okay place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "um leave that red ball here", "gold": {"action": "drop", "obj_type": "ball", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "red", "loc": null}}
+{"text": "robot leave this green key here", "gold": {"action": "drop", "obj_type": "key", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "green", "loc": null}}
+{"text": "leave the purple key here", "gold": {"action": "drop", "obj_type": "key", "color": "purple", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "purple", "loc": null}}
 {"text": "hey robot leave the green box here", "gold": {"action": "drop", "obj_type": "box", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "green", "loc": null}}
-{"text": "get yourself to this red key", "gold": {"action": "goto", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": "red", "loc": null}}
-{"text": "um get yourself to that box", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
+{"text": "leave that box here", "gold": {"action": "drop", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "leave the green box here", "gold": {"action": "drop", "obj_type": "box", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "green", "loc": null}}
 {"text": "um get yourself to the yellow box on your right", "gold": {"action": "goto", "obj_type": "box", "color": "yellow", "loc": "right"}, "pred": {"action": "pickup", "obj_type": "box", "color": "yellow", "loc": "right"}}
-{"text": "hey robot get yourself to this red box", "gold": {"action": "goto", "obj_type": "box", "color": "red", "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": "red", "loc": null}}
 {"text": "leave the green sphere here", "gold": {"action": "drop", "obj_type": "ball", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "green", "loc": null}}
 {"text": "leave this grey ball here", "gold": {"action": "drop", "obj_type": "ball", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "grey", "loc": null}}
-{"text": "robot stand in front of the purple box", "gold": {"action": "goto", "obj_type": "box", "color": "purple", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "purple", "loc": "front"}}
-{"text": "place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "robot get yourself to key", "gold": {"action": "goto", "obj_type": "key", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": null, "loc": null}}
 {"text": "robot place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
+{"text": "robot get yourself to a green key to your left", "gold": {"action": "goto", "obj_type": "key", "color": "green", "loc": "left"}, "pred": {"action": "pickup", "obj_type": "key", "color": "green", "loc": "left"}}
+{"text": "robot leave the gray key here", "gold": {"action": "drop", "obj_type": "key", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "grey", "loc": null}}
 {"text": "um leave gray ball here", "gold": {"action": "drop", "obj_type": "ball", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "grey", "loc": null}}
-{"text": "get yourself to the crate", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
-{"text": "um get yourself to the cube", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
+{"text": "robot leave the red box here", "gold": {"action": "drop", "obj_type": "box", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "red", "loc": null}}
+{"text": "robot leave red box here", "gold": {"action": "drop", "obj_type": "box", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "red", "loc": null}}
 {"text": "now leave a green key here", "gold": {"action": "drop", "obj_type": "key", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "green", "loc": null}}
-{"text": "um place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "drop", "obj_type": "box", "color": null, "loc": null}}
-{"text": "stand in front of a ball", "gold": {"action": "goto", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": null, "loc": "front"}}
-{"text": "now stand in front of a key", "gold": {"action": "goto", "obj_type": "key", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": null, "loc": "front"}}
+{"text": "leave yellow sphere here", "gold": {"action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}}
 {"text": "get yourself to purple ball to your right", "gold": {"action": "goto", "obj_type": "ball", "color": "purple", "loc": "right"}, "pred": {"action": "pickup", "obj_type": "ball", "color": "purple", "loc": "right"}}
-{"text": "okay get yourself to this cube", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
-{"text": "now place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "drop", "obj_type": "box", "color": null, "loc": null}}
-{"text": "now stand in front of this green box", "gold": {"action": "goto", "obj_type": "box", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "green", "loc": "front"}}
-{"text": "um get yourself to the box to your left", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": "left"}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": "left"}}
+{"text": "now snatch this read key", "gold": {"action": "pickup", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": null, "loc": null}}
+{"text": "now place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
 {"text": "now leave the yellow ball here", "gold": {"action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}}
-{"text": "get the great door to your left open", "gold": {"action": "open", "obj_type": "door", "color": "grey", "loc": "left"}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "left"}}
-{"text": "hey robot get yourself to the box", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}}
-{"text": "robot get yourself to grey key", "gold": {"action": "goto", "obj_type": "key", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": "grey", "loc": null}}
-{"text": "hey robot get yourself to this purple key", "gold": {"action": "goto", "obj_type": "key", "color": "purple", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": "purple", "loc": null}}
-{"text": "stand in front of gray ball", "gold": {"action": "goto", "obj_type": "ball", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "grey", "loc": "front"}}
+{"text": "robot leave the ball here", "gold": {"action": "drop", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": null, "loc": null}}
 {"text": "um leave that yellow box here", "gold": {"action": "drop", "obj_type": "box", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "yellow", "loc": null}}
 {"text": "um leave this blue key here", "gold": {"action": "drop", "obj_type": "key", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "blue", "loc": null}}
-{"text": "robot stand in front of a ball", "gold": {"action": "goto", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": null, "loc": "front"}}
-{"text": "okay leave the key here", "gold": {"action": "drop", "obj_type": "key", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": null, "loc": null}}
-{"text": "leave the red key here", "gold": {"action": "drop", "obj_type": "key", "color": "red", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "red", "loc": null}}
-{"text": "okay place it on the floor", "gold": {"action": "drop", "obj_type": null, "color": null, "loc": null}, "pred": {"action": "drop", "obj_type": "box", "color": null, "loc": null}}
 {"text": "leave this yellow ball here", "gold": {"action": "drop", "obj_type": "ball", "color": "yellow", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "yellow", "loc": null}}
-{"text": "okay leave the blue cube here", "gold": {"action": "drop", "obj_type": "box", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "blue", "loc": null}}
-{"text": "leave key here", "gold": {"action": "drop", "obj_type": "key", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": null, "loc": null}}
-{"text": "um leave a green key here", "gold": {"action": "drop", "obj_type": "key", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "green", "loc": null}}

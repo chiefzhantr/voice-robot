@@ -37,21 +37,29 @@ class PlanResult:
         return self.actions is not None
 
 
-def _cell_kind(grid, x, y) -> str:
-    """'free', 'door' (closed but can be opened), or 'blocked'."""
+def _cell_kind(grid, x, y, carrying=None, ignore_locks=False) -> str:
+    """'free', 'door' (closed, the robot can open it), or 'blocked'.
+
+    A locked door can only be opened if the robot carries a key of the same
+    colour. ignore_locks=True pretends every door can be opened: used to find
+    out which locked door is in the way.
+    """
     cell = grid.get(x, y)
     if cell is None:
         return "free"
     if cell.type == "door":
         if cell.is_open:
             return "free"
-        return "blocked" if cell.is_locked else "door"
+        if not cell.is_locked or ignore_locks:
+            return "door"
+        has_key = carrying is not None and carrying.type == "key" and carrying.color == cell.color
+        return "door" if has_key else "blocked"
     if cell.type == "goal" or cell.type == "floor":
         return "free"
     return "blocked"  # walls, balls, boxes, keys, lava
 
 
-def _successors(grid, state):
+def _successors(grid, state, carrying=None, ignore_locks=False):
     """Yield (actions, next_state). A closed door costs 2 (toggle + forward)."""
     x, y, d = state
     yield [LEFT], (x, y, (d - 1) % 4)
@@ -59,7 +67,7 @@ def _successors(grid, state):
     dx, dy = DIR_TO_VEC[d]
     nx, ny = x + dx, y + dy
     if 0 <= nx < grid.width and 0 <= ny < grid.height:
-        kind = _cell_kind(grid, nx, ny)
+        kind = _cell_kind(grid, nx, ny, carrying, ignore_locks)
         if kind == "free":
             yield [FORWARD], (nx, ny, d)
         elif kind == "door":
@@ -98,10 +106,12 @@ def _reconstruct(parents, end):
     return actions, states
 
 
-def plan(grid, start, targets, algorithm: str = "astar", max_expanded: int = 200_000) -> PlanResult:
+def plan(grid, start, targets, algorithm: str = "astar", max_expanded: int = 200_000,
+         carrying=None, ignore_locks: bool = False) -> PlanResult:
     """Find the shortest action sequence that ends with the robot facing a target.
 
-    grid: env.unwrapped.grid; start: (x, y, dir); targets: list of (x, y).
+    grid: env.unwrapped.grid; start: (x, y, dir); targets: list of (x, y);
+    carrying: the object the robot holds (a key opens the locked door of its colour).
     """
     t0 = time.perf_counter()
     targets = set(map(tuple, targets))
@@ -123,7 +133,7 @@ def plan(grid, start, targets, algorithm: str = "astar", max_expanded: int = 200
             if hit:
                 acts, states = _reconstruct(parents, s)
                 return PlanResult(acts, hit, expanded, time.perf_counter() - t0, "bfs", states)
-            for acts, ns in _successors(grid, s):
+            for acts, ns in _successors(grid, s, carrying, ignore_locks):
                 if ns not in parents:
                     parents[ns] = (s, acts)
                     frontier.append(ns)
@@ -142,7 +152,7 @@ def plan(grid, start, targets, algorithm: str = "astar", max_expanded: int = 200
             if hit:
                 acts, states = _reconstruct(parents, s)
                 return PlanResult(acts, hit, expanded, time.perf_counter() - t0, "astar", states)
-            for acts, ns in _successors(grid, s):
+            for acts, ns in _successors(grid, s, carrying, ignore_locks):
                 ng = g[s] + len(acts)
                 if ng < g.get(ns, 10**9):
                     g[ns] = ng
@@ -153,3 +163,16 @@ def plan(grid, start, targets, algorithm: str = "astar", max_expanded: int = 200
         raise ValueError(f"unknown algorithm {algorithm!r}")
 
     return PlanResult(None, None, expanded, time.perf_counter() - t0, algorithm)
+
+
+def locked_doors_in_way(grid, start, targets, carrying=None):
+    """Locked doors (that the robot cannot open now) on the shortest path to the
+    targets, in the order the robot would meet them. Empty if none."""
+    result = plan(grid, start, targets, "astar", ignore_locks=True)
+    doors = []
+    for x, y, _ in result.path:
+        cell = grid.get(x, y)
+        if cell is not None and cell.type == "door" and cell.is_locked and cell not in doors:
+            if not (carrying is not None and carrying.type == "key" and carrying.color == cell.color):
+                doors.append(cell)
+    return doors

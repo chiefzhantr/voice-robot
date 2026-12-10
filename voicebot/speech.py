@@ -81,7 +81,8 @@ class WhisperSTT:
             audio, language=self.language, fp16=False,
             # A short prompt with our vocabulary noticeably reduces errors like
             # "read bowl" instead of "red ball".
-            initial_prompt="Robot commands: go to, pick up, open the red green blue purple yellow grey ball box key door.",
+            initial_prompt=("Robot commands: go to, pick up, open, put down the red green blue purple "
+                            "yellow grey ball, box, key, door, goal. Hint. Next level."),
         )
         return result["text"].strip()
 

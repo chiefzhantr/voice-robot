@@ -1,32 +1,26 @@
-{"text": "now go get red ball on your left", "gold": {"action": "pickup", "obj_type": "ball", "color": "red", "loc": "left"}, "pred": {"action": "goto", "obj_type": "ball", "color": "red", "loc": "left"}}
-{"text": "um go open that door", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
-{"text": "hey robot go get blue ball", "gold": {"action": "pickup", "obj_type": "ball", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": "blue", "loc": null}}
-{"text": "hey robot go get red ball on your right", "gold": {"action": "pickup", "obj_type": "ball", "color": "red", "loc": "right"}, "pred": {"action": "goto", "obj_type": "ball", "color": "red", "loc": "right"}}
-{"text": "now walk to the gate", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "front"}}
-{"text": "retrieve a violet crate on your left", "gold": {"action": "pickup", "obj_type": "box", "color": "purple", "loc": "left"}, "pred": {"action": "goto", "obj_type": "box", "color": "purple", "loc": "left"}}
-{"text": "okay go get this green box", "gold": {"action": "pickup", "obj_type": "box", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "green", "loc": null}}
-{"text": "go get a violet box", "gold": {"action": "pickup", "obj_type": "box", "color": "purple", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "purple", "loc": null}}
-{"text": "grab the all", "gold": {"action": "pickup", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": null, "loc": null}}
-{"text": "um walk to gate", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "right"}}
-{"text": "go open the yellow door behind", "gold": {"action": "open", "obj_type": "door", "color": "yellow", "loc": "behind"}, "pred": {"action": "goto", "obj_type": "door", "color": "yellow", "loc": "behind"}}
-{"text": "i want that door opened", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
-{"text": "okay navigate to gate", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "right"}}
-{"text": "okay head towards this gate", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "front"}}
-{"text": "now go next to the door", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "front"}}
-{"text": "okay go get this crate", "gold": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": null, "loc": null}}
-{"text": "retrieve violet box on the right", "gold": {"action": "pickup", "obj_type": "box", "color": "purple", "loc": "right"}, "pred": {"action": "goto", "obj_type": "box", "color": "purple", "loc": "right"}}
-{"text": "robot take the key to your left", "gold": {"action": "pickup", "obj_type": "key", "color": null, "loc": "left"}, "pred": {"action": "goto", "obj_type": "key", "color": null, "loc": "left"}}
-{"text": "robot unlock the gate", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "right"}}
-{"text": "go get grey box", "gold": {"action": "pickup", "obj_type": "box", "color": "grey", "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "grey", "loc": null}}
-{"text": "go get a violet box ahead of you", "gold": {"action": "pickup", "obj_type": "box", "color": "purple", "loc": "front"}, "pred": {"action": "goto", "obj_type": "box", "color": "purple", "loc": "front"}}
-{"text": "take this red fox", "gold": {"action": "pickup", "obj_type": "box", "color": "red", "loc": null}, "pred": {"action": null, "obj_type": null, "color": "red", "loc": null}}
-{"text": "drive to the gate", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "front"}}
-{"text": "hey robot go get blew key", "gold": {"action": "pickup", "obj_type": "key", "color": "blue", "loc": null}, "pred": {"action": "goto", "obj_type": "key", "color": "blue", "loc": null}}
-{"text": "can you grab the great sphere", "gold": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "ball", "color": "green", "loc": null}}
-{"text": "okay can you open gate", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "right"}}
-{"text": "hey robot this ball go there", "gold": {"action": "goto", "obj_type": "ball", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "ball", "color": null, "loc": "front"}}
-{"text": "okay go and open that green door", "gold": {"action": "open", "obj_type": "door", "color": "green", "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": "green", "loc": "front"}}
-{"text": "um go get this yellow box on your right", "gold": {"action": "pickup", "obj_type": "box", "color": "yellow", "loc": "right"}, "pred": {"action": "goto", "obj_type": "box", "color": "yellow", "loc": "right"}}
-{"text": "take that red crate to your right", "gold": {"action": "pickup", "obj_type": "box", "color": "red", "loc": "right"}, "pred": {"action": "pickup", "obj_type": "box", "color": "red", "loc": null}}
-{"text": "hey robot open the gate", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "right"}}
-{"text": "go and open that door behind", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": "behind"}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "behind"}}
+{"text": "please open the door", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "hey robot go next to gate", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "um please open that door", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "approach purple fox", "gold": {"action": "goto", "obj_type": "box", "color": "purple", "loc": null}, "pred": {"action": null, "obj_type": null, "color": "purple", "loc": null}}
+{"text": "i want you to go to a gray fox", "gold": {"action": "goto", "obj_type": "box", "color": "grey", "loc": null}, "pred": {"action": null, "obj_type": null, "color": "grey", "loc": null}}
+{"text": "um find a violet key ahead of you", "gold": {"action": "goto", "obj_type": "key", "color": "purple", "loc": "front"}, "pred": {"action": "pickup", "obj_type": "key", "color": "purple", "loc": "front"}}
+{"text": "go open the door", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "find yellow key", "gold": {"action": "goto", "obj_type": "key", "color": "yellow", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": "yellow", "loc": null}}
+{"text": "now please go to the green square", "gold": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": "green", "loc": null}}
+{"text": "now go get the great sphere on your left", "gold": {"action": "pickup", "obj_type": "ball", "color": "grey", "loc": "left"}, "pred": {"action": "pickup", "obj_type": "ball", "color": "green", "loc": "left"}}
+{"text": "travel to the cube", "gold": {"action": "goto", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "box", "color": "green", "loc": null}}
+{"text": "robot walk to the green square", "gold": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": "green", "loc": null}}
+{"text": "robot unlock that crate", "gold": {"action": "open", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "box", "color": null, "loc": "left"}}
+{"text": "drive to the green square", "gold": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": "green", "loc": null}}
+{"text": "now travel to the green square", "gold": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": "green", "loc": null}}
+{"text": "find gray key", "gold": {"action": "goto", "obj_type": "key", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": "grey", "loc": null}}
+{"text": "i need this yellow fox pick it up", "gold": {"action": "pickup", "obj_type": "box", "color": "yellow", "loc": null}, "pred": {"action": "pickup", "obj_type": null, "color": "yellow", "loc": null}}
+{"text": "hey robot go to the green square", "gold": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": "green", "loc": null}}
+{"text": "head to the gate", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "go open a gate", "gold": {"action": "open", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "open", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "hey robot approach the door", "gold": {"action": "goto", "obj_type": "door", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "door", "color": null, "loc": "front"}}
+{"text": "robot go get the blue box on the left", "gold": {"action": "pickup", "obj_type": "box", "color": "blue", "loc": "left"}, "pred": {"action": "goto", "obj_type": "box", "color": "blue", "loc": "left"}}
+{"text": "approach the green square", "gold": {"action": "goto", "obj_type": "goal", "color": null, "loc": null}, "pred": {"action": "goto", "obj_type": "goal", "color": "green", "loc": null}}
+{"text": "okay pick up cube", "gold": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": "green", "loc": null}}
+{"text": "hey robot find that gray key", "gold": {"action": "goto", "obj_type": "key", "color": "grey", "loc": null}, "pred": {"action": "pickup", "obj_type": "key", "color": "grey", "loc": null}}
+{"text": "pick the cube up", "gold": {"action": "pickup", "obj_type": "box", "color": null, "loc": null}, "pred": {"action": "pickup", "obj_type": "box", "color": "blue", "loc": null}}
