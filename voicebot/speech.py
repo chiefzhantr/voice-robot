@@ -89,13 +89,16 @@ class WhisperSTT:
 
 # ------------------------------------------------------------ text-to-speech
 class Speaker:
-    """Offline voice replies. Uses pyttsx3; on macOS falls back to `say`."""
+    """Offline voice replies. On macOS uses the built-in `say` command (pyttsx3 on
+    macOS often goes silent after the first reply); elsewhere uses pyttsx3."""
 
     def __init__(self, enabled: bool = True):
         self.enabled = enabled
         self.engine = None
         if not enabled:
             return
+        if platform.system() == "Darwin" and shutil.which("say"):
+            return  # `say` is used directly in say()
         try:
             import pyttsx3
 

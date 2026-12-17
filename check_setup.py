@@ -86,8 +86,8 @@ def tts():
     from voicebot.speech import Speaker
 
     s = Speaker()
-    assert s.engine is not None, "pyttsx3 not working (macOS `say` fallback will be used)"
-    return "pyttsx3 ready"
+    s.say("Voice check. If you can hear me, replies work.")
+    return "spoke a test phrase (you should have heard it)"
 
 
 def mic_test():

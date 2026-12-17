@@ -2,106 +2,6 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Game by voice (DistilBERT)",
-      "type": "debugpy",
-      "request": "launch",
-      "program": "demo.py",
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}",
-      "args": [
-        "--voice",
-        "--parser",
-        "bert",
-        "--game",
-        "--seed",
-        "1"
-      ],
-      "python": "${workspaceFolder}/.venv/bin/python"
-    },
-    {
-      "name": "Game, typed (backup)",
-      "type": "debugpy",
-      "request": "launch",
-      "program": "demo.py",
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}",
-      "args": [
-        "--parser",
-        "bert",
-        "--game",
-        "--seed",
-        "1"
-      ],
-      "python": "${workspaceFolder}/.venv/bin/python"
-    },
-    {
-      "name": "Free play: voice (DistilBERT)",
-      "type": "debugpy",
-      "request": "launch",
-      "program": "demo.py",
-      "args": [
-        "--voice",
-        "--parser",
-        "bert",
-        "--seed",
-        "1"
-      ],
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}",
-      "python": "${workspaceFolder}/.venv/bin/python"
-    },
-    {
-      "name": "Free play: typed (backup)",
-      "type": "debugpy",
-      "request": "launch",
-      "program": "demo.py",
-      "args": [
-        "--parser",
-        "bert",
-        "--seed",
-        "1"
-      ],
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}",
-      "python": "${workspaceFolder}/.venv/bin/python"
-    },
-    {
-      "name": "Demo: voice, Russian/Kazakh (Qwen)",
-      "type": "debugpy",
-      "request": "launch",
-      "program": "demo.py",
-      "args": [
-        "--voice",
-        "--parser",
-        "qwen",
-        "--language",
-        "auto",
-        "--seed",
-        "1"
-      ],
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}",
-      "python": "${workspaceFolder}/.venv/bin/python"
-    },
-    {
-      "name": "Demo: multi-room level",
-      "type": "debugpy",
-      "request": "launch",
-      "program": "demo.py",
-      "args": [
-        "--voice",
-        "--parser",
-        "bert",
-        "--level",
-        "BabyAI-GoTo-v0",
-        "--seed",
-        "2"
-      ],
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}",
-      "python": "${workspaceFolder}/.venv/bin/python"
-    },
-    {
       "name": "Check setup before demo",
       "type": "debugpy",
       "request": "launch",
@@ -112,6 +12,45 @@
       "console": "integratedTerminal",
       "cwd": "${workspaceFolder}",
       "python": "${workspaceFolder}/.venv/bin/python"
+    },
+    {
+      "name": "Demo: level 3 by voice (DistilBERT)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "--voice",
+        "--parser",
+        "bert",
+        "--game",
+        "--start",
+        "3",
+        "--seed",
+        "1"
+      ]
+    },
+    {
+      "name": "Demo: multi-room, RU/KK/EN (Qwen)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "demo.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "--voice",
+        "--parser",
+        "qwen",
+        "--language",
+        "auto",
+        "--level",
+        "BabyAI-GoTo-v0",
+        "--seed",
+        "2"
+      ]
     }
   ]
 }
