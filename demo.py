@@ -48,9 +48,18 @@ def meta_command(text: str) -> str | None:
     for name, words in META.items():
         if t in words:
             return name
-    if re.fullmatch(r"(go to )?level \d", t):
+    if level_number(t) is not None:
         return "level"
     return None
+
+
+def level_number(text: str) -> int | None:
+    """'level 3', 'go to level three' (Whisper often writes numbers as words) -> 3."""
+    m = re.fullmatch(r"(?:go to )?level (\d|one|two|three|four)", text)
+    if not m:
+        return None
+    w = m.group(1)
+    return int(w) if w.isdigit() else ["one", "two", "three", "four"].index(w) + 1
 
 
 def main():
@@ -161,7 +170,7 @@ def main():
                 load(new_seed=False)
                 continue
             if meta == "level" and args.game:
-                n = int(re.search(r"\d", text).group())
+                n = level_number(re.sub(r"[^\w\s]", "", text.lower()).strip())
                 if n in LEVELS:
                     level_no = n
                     load(new_seed=False)
