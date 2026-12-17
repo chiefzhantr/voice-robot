@@ -15,7 +15,8 @@
         "--game",
         "--seed",
         "1"
-      ]
+      ],
+      "python": "${workspaceFolder}/.venv/bin/python"
     },
     {
       "name": "Game, typed (backup)",
@@ -30,7 +31,8 @@
         "--game",
         "--seed",
         "1"
-      ]
+      ],
+      "python": "${workspaceFolder}/.venv/bin/python"
     },
     {
       "name": "Free play: voice (DistilBERT)",
@@ -45,7 +47,8 @@
         "1"
       ],
       "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python"
     },
     {
       "name": "Free play: typed (backup)",
@@ -59,7 +62,8 @@
         "1"
       ],
       "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python"
     },
     {
       "name": "Demo: voice, Russian/Kazakh (Qwen)",
@@ -76,7 +80,8 @@
         "1"
       ],
       "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python"
     },
     {
       "name": "Demo: multi-room level",
@@ -93,7 +98,8 @@
         "2"
       ],
       "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python"
     },
     {
       "name": "Check setup before demo",
@@ -104,7 +110,8 @@
         "--mic"
       ],
       "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python"
     }
   ]
 }
